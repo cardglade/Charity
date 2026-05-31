@@ -1,0 +1,221 @@
+/* ============================
+   Aid Tracker Styling
+============================= */
+
+#aid-progress-nikefoundation {
+  background: linear-gradient(135deg, #0a1930, #122b45);
+  color: #fff;
+  padding: 5rem 1.5rem;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+#aid-progress-nikefoundation::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 250px;
+  height: 250px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+#aid-progress-nikefoundation::after {
+  content: "";
+  position: absolute;
+  bottom: -70px;
+  left: -70px;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.aid-progress-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.aid-progress-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.aid-progress-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #ffcc70, #ff8177);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.aid-progress-header p {
+  font-size: 1.1rem;
+  color: #cfd8e3;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.aid-progress-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 2rem;
+}
+
+.aid-progress-card {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 1.5rem;
+  padding: 2.5rem 1.5rem; /* Padding controls card size */
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: auto; /* Explicitly auto so cards grow with content */
+}
+
+.aid-progress-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
+
+.aid-progress-card h3 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  color: #ffcc70;
+}
+
+.aid-progress-card p {
+  font-size: 1rem;
+  color: #e5eaf0;
+}
+
+.aid-progress-footer {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.aid-progress-footer p {
+  font-size: 1.05rem;
+  color: #cdd6e0;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ============================
+   Responsive Adjustments
+============================= */
+
+/* Tablets and below (<= 768px) */
+@media (max-width: 768px) {
+  #aid-progress-nikefoundation {
+    padding: 4rem 1.2rem;
+  }
+
+  .aid-progress-header h2 {
+    font-size: 2rem;
+  }
+
+  .aid-progress-header p {
+    font-size: 1rem;
+  }
+
+  .aid-progress-card {
+    padding: 2rem 1.2rem;
+  }
+
+  .aid-progress-card h3 {
+    font-size: 1.8rem;
+  }
+
+  .aid-progress-card p {
+    font-size: 0.95rem;
+  }
+
+  .aid-progress-footer p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile Large (<= 480px) */
+@media (max-width: 480px) {
+  #aid-progress-nikefoundation {
+    padding: 3.2rem 1rem;
+  }
+
+  .aid-progress-header h2 {
+    font-size: 1.7rem;
+  }
+
+  .aid-progress-header p {
+    font-size: 0.9rem;
+  }
+
+  .aid-progress-grid {
+    gap: 1.5rem;
+  }
+
+  .aid-progress-card {
+    padding: 1.5rem 1rem;
+    border-radius: 1rem;
+  }
+
+  .aid-progress-card h3 {
+    font-size: 1.5rem;
+  }
+
+  .aid-progress-card p {
+    font-size: 0.9rem;
+  }
+
+  .aid-progress-footer p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Smallest devices (<= 360px) */
+@media (max-width: 360px) {
+  #aid-progress-nikefoundation {
+    padding: 2.5rem 0.8rem;
+  }
+
+  .aid-progress-header h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .aid-progress-header p {
+    font-size: 0.8rem;
+    max-width: 90%;
+  }
+
+  .aid-progress-grid {
+    grid-template-columns: repeat(2, 1fr); /* Force 2x2 grid */
+    gap: 1rem;
+  }
+
+  .aid-progress-card {
+    padding: 1rem 0.7rem; /* Smaller padding controls card size */
+    border-radius: 0.8rem;
+  }
+
+  .aid-progress-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .aid-progress-card p {
+    font-size: 0.8rem;
+  }
+
+  .aid-progress-footer p {
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+}

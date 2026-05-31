@@ -1,0 +1,336 @@
+/* ============================
+   Premium Aid Tracker Styling (Complete & Responsive)
+============================= */
+
+#premium-aid-tracker {
+  background: linear-gradient(135deg, #fff5f5, #fefefe);
+  color: #111;
+  padding: 3.5rem 1rem; /* reduced padding for more card width */
+  font-family: "Inter", "Segoe UI", sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+#premium-aid-tracker::before {
+  content: "";
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 200px;
+  height: 200px;
+  background: rgba(255,76,76,0.05);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+#premium-aid-tracker::after {
+  content: "";
+  position: absolute;
+  bottom: -50px;
+  left: -50px;
+  width: 240px;
+  height: 240px;
+  background: rgba(255,76,76,0.03);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+/* Container */
+.premium-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* Section Title */
+.premium-section-title {
+  font-size: 2rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  color: #111;
+}
+
+/* Grid */
+.premium-causes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* ============================
+   Premium Aid Cards
+============================= */
+.premium-cause-card {
+  background: #0a1930;
+  border-radius: 1.5rem;
+  padding: 2rem 1.5rem; /* increased padding for better spacing */
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.premium-cause-card::before {
+  content: "";
+  position: absolute;
+  top: -25px;
+  right: -25px;
+  width: 130px;
+  height: 130px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.premium-cause-card::after {
+  content: "";
+  position: absolute;
+  bottom: -30px;
+  left: -30px;
+  width: 170px;
+  height: 170px;
+  background: rgba(255,255,255,0.03);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.premium-cause-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+}
+
+/* Image */
+.premium-cause-card img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  border: 3px solid rgba(255,255,255,0.2);
+  position: relative;
+  z-index: 1;
+}
+
+/* Heading */
+.premium-cause-card h4 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  color: #fff;
+  position: relative;
+  z-index: 1;
+}
+
+/* Paragraph */
+.premium-cause-card p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 1.2rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* Progress */
+.premium-progress-wrap {
+  width: 100%;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.premium-progress-amount {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.4rem;
+  position: relative;
+  z-index: 1;
+}
+
+.premium-progress-amount .earned {
+  color: #4ade80;
+}
+
+.premium-progress-amount .goal {
+  color: #cbd5e1;
+}
+
+.premium-progress-bar {
+  height: 8px;
+  width: 100%;
+  background: rgba(255,255,255,0.1);
+  border-radius: 999px;
+  overflow: hidden;
+  position: relative;
+}
+
+.premium-progress-fill {
+  height: 100%;
+  background: #ff6b6b;
+  border-radius: 999px;
+  width: 0;
+}
+
+/* Buttons */
+.premium-btn-support {
+  display: block;
+  width: 100%;
+  padding: 0.7rem 0; /* slightly increased */
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #ff4c4c;
+  border-radius: 0.75rem;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.3s ease;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.premium-btn-support:hover {
+  background-color: #e63939;
+  transform: translateY(-2px);
+}
+
+/* Urgent Card */
+.premium-cause-card.urgent {
+  background: rgba(255,76,76,0.12);
+}
+
+.premium-cause-card.urgent h4 {
+  color: #ff4c4c; 
+}
+
+.premium-btn-urgent {
+  background-color: #ff4c4c;
+}
+
+.premium-btn-urgent:hover {
+  background-color: #e63939;
+}
+
+/* ============================
+   Responsive Grid and Card Scaling
+============================= */
+@media (max-width: 768px) {
+  #premium-aid-tracker {
+    padding: 3rem 0.8rem;
+  }
+
+  .premium-causes-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.2rem;
+  }
+
+  .premium-cause-card {
+    padding: 1.6rem 1.2rem; /* slightly increased */
+  }
+
+  .premium-cause-card img {
+    width: 95px;
+    height: 95px;
+  }
+
+  .premium-cause-card h4 {
+    font-size: 1.05rem;
+  }
+
+  .premium-cause-card p {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #premium-aid-tracker {
+    padding: 2.5rem 0.6rem;
+  }
+
+  .premium-causes-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .premium-cause-card {
+    padding: 1.4rem 0.9rem; /* increased */
+  }
+
+  .premium-cause-card img {
+    width: 85px;
+    height: 85px;
+  }
+
+  .premium-cause-card h4 {
+    font-size: 1rem;
+  }
+
+  .premium-cause-card p {
+    font-size: 0.8rem;
+  }
+
+  .premium-progress-amount {
+    font-size: 0.75rem;
+  }
+
+  .premium-progress-bar {
+    height: 6px;
+  }
+
+  .premium-btn-support {
+    font-size: 0.85rem;
+    padding: 0.6rem 0; /* slightly increased */
+  }
+}
+
+@media (max-width: 360px) {
+  #premium-aid-tracker {
+    padding: 2rem 0.5rem;
+  }
+
+  .premium-causes-grid {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .premium-cause-card {
+    padding: 1.2rem 0.8rem; /* slightly increased */
+    border-radius: 0.75rem;
+  }
+
+  .premium-cause-card img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .premium-cause-card h4 {
+    font-size: 0.95rem;
+  }
+
+  .premium-cause-card p {
+    font-size: 0.75rem;
+  }
+
+  .premium-progress-amount {
+    font-size: 0.7rem;
+  }
+
+  .premium-progress-bar {
+    height: 5px;
+  }
+
+  .premium-btn-support {
+    font-size: 0.8rem;
+    padding: 0.55rem 0; /* slightly increased */
+  }
+}

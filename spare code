@@ -1,0 +1,92 @@
+
+        <!-- Mission, Vision, Values Section 
+        <section id="mission-vision-values" class="fade-in">
+            <div class="mvv-grid">
+                <!-- Mission Card -->
+                <div class="mvv-card">
+                    <div class="mvv-icon"><i class="fas fa-bullseye"></i></div>
+                    <h4>Our Mission</h4>
+                    <p>
+                        Our mission is to empower communities worldwide through strategic and
+                        sustainable initiatives in education, health, and environmental
+                        conservation. We strive to create lasting change and provide
+                        opportunities for a better life for all.
+                    </p>
+                </div>
+
+                <!-- Vision Card -->
+                <div class="mvv-card">
+                    <div class="mvv-icon"><i class="fas fa-eye"></i></div>
+                    <h4>Our Vision</h4>
+                    <p>
+                        We envision a world where every individual has access to the resources
+                        they need to thrive, a world without poverty, inequality, and suffering.
+                        A world where communities are resilient, and every person can achieve
+                        their full potential.
+                    </p>
+                </div>
+
+                <!-- Values Card -->
+                <div class="mvv-card">
+                    <div class="mvv-icon"><i class="fas fa-hands-helping"></i></div>
+                    <h4>Our Values</h4>
+                    <p>We operate with transparency and accountability, approach our work with empathy and kindness,
+                        believe in the power of working together, and build sustainable solutions that last, empowering
+                        communities and creating lasting impact.</p>
+                </div>
+            </div>
+        </section> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- =======================
+   Email Subscription Section
+   ======================= -->
+<section id="nike-subscribe-elite">
+  <div class="nike-subscribe-container">
+
+    <!-- Text Content -->
+    <div class="nike-subscribe-text-wrapper">
+      <h2 class="nike-subscribe-title">Stay in the Loop</h2>
+      <p class="nike-subscribe-text">
+        Subscribe to Nike Foundation’s newsletter to hear about our projects, inspiring stories, and how your support makes a real impact.
+      </p>
+    </div>
+
+    <!-- Form Content -->
+    <div class="nike-subscribe-form-wrapper">
+      <form id="nike-subscribe-form" class="nike-subscribe-form">
+        <div class="nike-subscribe-input-wrapper">
+          <i class="fas fa-envelope"></i>
+          <input 
+            type="email" 
+            id="nike-subscribe-email" 
+            class="nike-subscribe-input" 
+            placeholder="Enter your email address" 
+            required 
+          />
+        </div>
+        <button type="submit" class="nike-subscribe-btn">
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </form>
+      <div id="nike-subscribe-feedback" class="nike-subscribe-feedback"></div>
+    </div>
+
+  </div>
+</section>

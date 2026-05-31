@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic Meta -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Nike Foundation</title>
+  <meta name="description" content="Browse Nike Foundation gallery showcasing photos of charity events, volunteers, and communities impacted by your donations.">
+  <meta name="keywords" content="Nike Foundation gallery, charity photos, volunteer work, nonprofit events, community impact, donation impact images">
+  <meta name="author" content="Nike Foundation">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#091747">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://nike-foundation.netlify.app/gallery.html">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Favicons -->
+    <link rel="icon" href="https://placehold.co/32x32/E10000/fff?text=NIKE" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://placehold.co/180x180/E10000/fff?text=NIKE">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://placehold.co/32x32/E10000/fff?text=NIKE">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://placehold.co/16x16/E10000/fff?text=NIKE">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nike-foundation.netlify.app/gallery.html">
+  <meta property="og:title" content="Gallery - Nike Foundation">
+  <meta property="og:description" content="A photo gallery capturing Nike Foundation’s charity events, volunteers, and the lives impacted by your support.">
+  <meta property="og:image" content="https://nike-foundation.netlify.app/images/og-gallery.jpg">
+  <meta property="og:site_name" content="Nike Foundation">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://nike-foundation.netlify.app/gallery.html">
+  <meta name="twitter:title" content="Gallery - Nike Foundation">
+  <meta name="twitter:description" content="Explore our gallery: images of charity events, volunteers, and community impact supported by Nike Foundation.">
+  <meta name="twitter:image" content="https://nike-foundation.netlify.app/images/twitter-gallery.jpg">
+
+  <!-- JSON-LD Schema (Organization + WebPage + BreadcrumbList + ImageGallery + FAQ) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://nike-foundation.netlify.app/#organization",
+        "name": "Nike Foundation",
+        "url": "https://nike-foundation.netlify.app/",
+        "logo": "https://nike-foundation.netlify.app/images/logo.png"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://nike-foundation.netlify.app/gallery.html#webpage",
+        "url": "https://nike-foundation.netlify.app/gallery.html",
+        "name": "Gallery - Nike Foundation",
+        "isPartOf": {
+          "@id": "https://nike-foundation.netlify.app/#website"
+        },
+        "about": {
+          "@id": "https://nike-foundation.netlify.app/#organization"
+        },
+        "description": "Browse the gallery of Nike Foundation showcasing the impact of donations through charity events, volunteers, and community initiatives."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://nike-foundation.netlify.app/gallery.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://nike-foundation.netlify.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Gallery",
+            "item": "https://nike-foundation.netlify.app/gallery.html"
+          }
+        ]
+      },
+      {
+        "@type": "ImageGallery",
+        "@id": "https://nike-foundation.netlify.app/gallery.html#gallery",
+        "name": "Nike Foundation Image Gallery",
+        "description": "A visual journey of Nike Foundation's work, charity events, volunteers, and impact stories.",
+        "image": [
+          "https://i.pinimg.com/1200x/f2/4e/cb/f24ecbc1ed5c22391fc9f4dac36301e9.jpg",
+          "https://i.pinimg.com/1200x/64/dc/ac/64dcacbad8737753e76caf5d88fcc9a3.jpg",
+          "https://i.pinimg.com/736x/24/14/b2/2414b287db612a4e06120cc9795bce6b.jpg"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://nike-foundation.netlify.app/gallery.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I use the images from the gallery?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All images are property of Nike Foundation and may only be used with prior permission for non-commercial purposes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the gallery showcase?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The gallery highlights charity events, volunteer activities, and the positive changes made possible by donations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How often is the gallery updated?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We regularly update the gallery with new images from ongoing projects, events, and fieldwork."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Styles & Fonts -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Urgent Alert Bar -->
+<div class="urgent-alert">
+    <p id="alert-message" class="text-sm md:text-base font-semibold uppercase tracking-wide"></p>
+    <a id="alert-link" href="#" class="bg-white text-red-700 font-bold py-2 px-4 rounded-full text-xs md:text-sm hover:bg-gray-100 transition duration-300">
+        Donate Now
+    </a>
+</div>
+
+    <!-- Header -->
+    <header>
+        <div class="flex items-center">
+            <img src="https://placehold.co/50x50/E10000/fff?text=NIKE" alt="Nike Foundation Logo" class="h-10 w-10 mr-3 rounded-full">
+            <h1 class="text-2xl font-bold" style="font-family: 'Inter', sans-serif;">Nike Foundation</h1>
+        </div>
+
+        <!-- Desktop Navigation -->
+<nav id="desktop-nav" class="md:flex space-x-6 items-center">
+    <a href="index.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Home</a>
+    <a href="about-us.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">About Us</a>
+    <a href="causes.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Our Causes</a>
+    <a href="gallery.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Gallery</a>
+    <a href="donations.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Donate</a>
+    <!-- <a href="adopt-pets.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Adopt & Love</a> -->
+</nav>
+
+<!-- Mobile Hamburger Menu -->
+<div class="md:hidden hamburger" id="hamburger-menu">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+</div>
+
+<!-- Mobile Navigation Overlay -->
+<nav class="mobile-menu" id="mobile-menu-overlay">
+    <a href="index.html" class="mobile-link">Home</a>
+    <a href="about-us.html" class="mobile-link">About Us</a>
+    <a href="causes.html" class="mobile-link">Our Causes</a>
+    <a href="gallery.html" class="mobile-link">Gallery</a>
+    <a href="donations.html" class="mobile-link">Donate</a>
+    <!-- <a href="adopt-pets.html" class="mobile-link">Adopt & Love</a> -->
+</nav>
+    </header>
+
+    <main>
+    <!-- Gallery Hero Section -->
+<section id="gallery-hero" class="gallery-hero">
+  <div class="gallery-hero-content">
+    <h2 class="gallery-hero-title">Moments of Change</h2>
+    <p class="gallery-hero-subtitle">
+      A visual journey through the lives touched by your generosity. Our gallery captures the real-world impact of your support.
+    </p>
+  </div>
+</section>
+
+        <!-- Photo Gallery -->
+        <section class="fade-in bg-white">
+            <div class="max-w-5xl mx-auto gallery-grid px-4">
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/1200x/f2/4e/cb/f24ecbc1ed5c22391fc9f4dac36301e9.jpg" alt="Homelessness outreach">
+                    <p>Volunteers distributing food to the homeless</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/736x/cc/cf/74/cccf742b28e0bf9d88d9b84ac5b5554d.jpg" alt="Education program">
+                    <p>Students in a computer lab funded by the foundation</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/1200x/d6/02/d4/d602d4bfb0a059c1986594fd84385d27.jpg" alt="Animal rescue">
+                    <p>A rescued dog finds a new home</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/1200x/64/dc/ac/64dcacbad8737753e76caf5d88fcc9a3.jpg" alt="Community event">
+                    <p>A community clean-up day organized by our volunteers</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/736x/20/8c/77/208c77afe15f9220b76d288fdbb5651b.jpg" alt="Youth mentoring">
+                    <p>A mentor and student working together</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/736x/24/14/b2/2414b287db612a4e06120cc9795bce6b.jpg" alt="Field work">
+                    <p>On-the-ground support for disaster relief</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<!-- ============================
+     Footer
+============================= -->
+<footer>
+  <div>
+    <!-- Left Section: Logo + Mission -->
+    <div class="footer-left">
+      <div class="footer-logo">
+        <img src="https://placehold.co/50x50/E10000/fff?text=NIKE" 
+             alt="Nike Foundation Logo">
+        <h3>Nike Foundation</h3>
+      </div>
+      <p>
+        Empowering communities, nurturing lives, transforming futures through sustainable impact.
+      </p>
+    </div>
+
+    <!-- Right Section: Socials + Navigation -->
+    <div class="footer-right">
+      <!-- Social Media -->
+<div class="footer-socials">
+  <a href="https://x.com/TheNikeFdn" aria-label="Twitter" target="_blank" rel="noopener">
+    <i class="fab fa-x-twitter"></i>
+  </a>
+  <a href="#" aria-label="YouTube" target="_blank" rel="noopener">
+    <i class="fab fa-youtube"></i>
+  </a>
+  <a href="https://t.me/+rWQXJfFnZPllYjg8" aria-label="Telegram" target="_blank" rel="noopener">
+    <i class="fab fa-telegram-plane"></i>
+  </a>
+  <a href="https://www.tiktok.com/@thenikefoundation" aria-label="TikTok" target="_blank" rel="noopener">
+    <i class="fab fa-tiktok"></i>
+  </a>
+</div>
+
+
+      <!-- Navigation -->
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="causes.html">Our Causes</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="donations.html">Donate</a>
+      </nav>
+
+      <!-- Copyright -->
+      <p>&copy; 2025 Nike Foundation. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <strong>We use cookies to improve your experience. By continuing to visit this site, you agree to our use of cookies.</strong>
+        <button id="accept-cookies">Accept</button>
+    </div>
+
+    <script src="script.js"></script>
+    <!-- JS Script -->
+    <script src="urgent-alert.js"></script>
+    <!-- Track site views -->
+    <script src="track-view.js"></script>
+</body>
+</html>

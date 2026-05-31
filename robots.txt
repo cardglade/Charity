@@ -1,0 +1,7 @@
+# robots.txt for Nike Foundation
+# Allow all search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://nike-foundation.netlify.app/sitemap.xml

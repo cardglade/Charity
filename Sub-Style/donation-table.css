@@ -1,0 +1,168 @@
+/* Donor Wall Component Styles */
+
+#donor-wall {
+  padding: 3rem 1rem;
+  background: #eeeeee;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.donor-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Header */
+.donor-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.donor-header h3 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+.donor-header p {
+  color: #4b5563;
+  font-size: 1rem;
+}
+
+/* Table */
+.table-wrapper {
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.donor-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+.donor-table th,
+.donor-table td {
+  padding: 1rem 1.5rem;
+  text-align: left;
+  white-space: nowrap;
+}
+.donor-table thead {
+  background: #f3f4f6;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  color: #374151;
+  font-weight: 600;
+}
+.donor-table tbody tr {
+  border-top: 1px solid #e5e7eb;
+  transition: background 0.2s ease;
+}
+.donor-table tbody tr:hover {
+  background: #f9fafb;
+}
+.donor-table td {
+  font-size: 0.95rem;
+  color: #111827;
+}
+
+/* Totals Grid */
+.totals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+.total-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.total-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+.total-card h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+.total-card p {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #2563eb;
+}
+.total-card span {
+  display: block;
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+/* ============================
+   Smallest Devices (<= 360px)
+============================= */
+@media (max-width: 360px) {
+  #donor-wall {
+    padding: 1.5rem 0.5rem;
+  }
+
+  .donor-header {
+    margin-bottom: 1.2rem;
+  }
+
+  .donor-header h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .donor-header p {
+    font-size: 0.75rem;
+  }
+
+  .table-wrapper {
+    border-radius: 0.6rem;
+  }
+
+  .donor-table th,
+  .donor-table td {
+    padding: 0.6rem 0.7rem;
+    font-size: 0.75rem;
+  }
+
+  .donor-table thead {
+    font-size: 0.75rem;
+  }
+
+  .donor-table td {
+    font-size: 0.75rem;
+  }
+
+  .totals-grid {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+    margin-top: 1.5rem;
+  }
+
+  .total-card {
+    padding: 0.9rem;
+    border-radius: 0.75rem;
+  }
+
+  .total-card h4 {
+    font-size: 0.85rem;
+  }
+
+  .total-card p {
+    font-size: 1.05rem;
+  }
+
+  .total-card span {
+    font-size: 0.7rem;
+  }
+}

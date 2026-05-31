@@ -1,0 +1,687 @@
+/* === Uiverse 3D Card (Smit-Prajapati) – tweaked for grid use === */
+.gallery-rid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px; /* spacing between cards */
+  justify-content: center;
+}
+
+.gallery-rid .gallery-tem {
+  display: block;
+}
+
+/* Your parent card */
+.parent {
+  position: relative;
+  width: 100%;         /* take full width of grid cell */
+  max-width: 300px;    /* prevent stretching too large */
+  height: 430px;
+  margin: 0 auto;      /* center inside grid cell */
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgb(0, 255, 214) 0%, rgb(8, 226, 96) 100%);
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .gallery-rid {
+    grid-template-columns: 1fr;  /* single column on small screens */
+    gap: 15px;
+  }
+  .parent {
+    max-width: 100%;  /* full width on mobile */
+    height: auto;     /* let it expand naturally */
+  }
+}
+
+@media (min-width: 1200px) {
+  .gallery-rid {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns on large screens */
+  }
+}
+
+
+.card {
+  height: 100%;
+  border-radius: 28px;      /* slightly tighter to fit multiple in grid */
+  background: linear-gradient(135deg, rgb(0, 255, 214) 0%, rgb(8, 226, 96) 100%);
+  overflow: hidden;
+}
+
+.glass {
+  transform-style: preserve-3d;
+  position: absolute;
+  inset: 8px;
+  border-radius: 28px;
+}
+
+.content {
+  transform: translate3d(0, 0, 26px);
+}
+
+.title2 {
+  display: block;
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 900;
+  font-size: 17px;
+  line-height: 1;
+}
+
+.text2 {
+  display: block;
+  color: rgba(255, 255, 255, 0.70);
+  font-size: 13px;
+  margin-left: 13px;
+  margin-right: 13px;
+  margin-top: 7px;
+  margin-bottom: 7px;
+  line-height: 1.3;
+}
+
+.bottom {
+  padding: 10px 12px;
+  transform-style: preserve-3d;
+  position: absolute;
+  bottom: 0px;
+  left: 0px;
+  right: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transform: translate3d(0, 0, 26px);
+}
+
+.bottom .view-more {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: flex-end;
+  transition: all 0.2s ease-in-out;
+}
+
+.bottom .view-more:hover {
+  transform: translate3d(0, 0, 10px);
+}
+
+.bottom .view-more .view-more-button {
+  background: none;
+  border: none;
+  color: #00c37b;
+  font-weight: 600;
+  font-size: 10px;
+  cursor: pointer;
+  padding: 7px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 999px;
+  background: rgb(255, 255, 255);
+  border: none;
+  display: grid;
+  place-content: center;
+  height: 28px;
+}
+
+.bottom .social-buttons-container {
+  display: block;
+}
+
+.logo {
+  position: absolute;
+  right: 0;
+  top: 0;
+  transform-style: preserve-3d;
+}
+
+.logo .circle {
+  display: block;
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  top: 0;
+  right: 0;
+  box-shadow: rgba(100, 100, 111, 0.2) -10px 10px 20px 0px;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  background: rgba(0, 249, 203, 0.2);
+  transition: all 0.5s ease-in-out;
+}
+
+.logo .circle1 { width: 75px; transform: translate3d(0, 0, 20px); top: 8px; right: 8px; }
+.logo .circle2 { width: 60px; transform: translate3d(0, 0, 40px); top: 10px; right: 10px; -webkit-backdrop-filter: blur(1px); backdrop-filter: blur(1px); transition-delay: 0.4s; }
+.logo .circle3 { width: 45px;  transform: translate3d(0, 0, 60px); top: 12px; right: 12px; display: grid; place-content: center; transition-delay: 1.6s; }
+.logo .circle4 { width: 45px;  transform: translate3d(0, 0, 80px); top: 12px; right: 12px; display: grid; place-content: center; transition-delay: 1.6s; }
+.logo .circle4 .price {
+  display: block;
+  color: rgb(255, 255, 255);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.parent:hover .card {
+  box-shadow: rgba(5, 71, 17, 0.3) 30px 50px 25px -40px, rgba(5, 71, 17, 0.1) 0px 25px 30px 0px;
+}
+
+.parent:hover .card .bottom .social-buttons-container .social-button {
+  transform: translate3d(0, 0, 50px);                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
+  box-shadow: rgba(5, 71, 17, 0.2) -5px 20px 10px 0px;
+}
+
+.parent:hover .card .logo .circle2 { transform: translate3d(0, 0, 60px); }
+.parent:hover .card .logo .circle3 { transform: translate3d(0, 0, 80px); }
+.parent:hover .card .logo .circle4 { transform: translate3d(0, 0, 100px); }
+.parent:hover .card .logo .circle5 { transform: translate3d(0, 0, 120px); }
+
+/* --- Pet-specific bits inside the Uiverse card --- */
+.pet-thumb {
+  position: absolute;
+  height: 280px;
+  width: 280px;
+  object-fit: cover;
+}
+
+.parent2{
+    height: 280px;
+    width: 280px;
+    position: absolute;
+    overflow: hidden;
+    border-radius: 12px;
+    margin: 10px;
+}
+
+.parent3{
+    width: 280px;
+    background-color: #006642;
+    position: absolute;
+    margin: 10px;
+    bottom: 0;
+    border-radius: 12px;
+    display: block;
+}
+
+.adopt-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-left: 11px;
+  margin-bottom: 7px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.70);
+  background: rgba(0, 195, 123, 0.20);
+  border: 1px solid rgba(0, 195, 123, 0.35);
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+/* Container */
+.search-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 1000px;   /* keeps things centered on large screens */
+  margin: 0 auto;
+  padding: 0 12px;
+  height: 50px;
+  box-sizing: border-box;
+}
+
+/* Input wrapper with icon */
+.search-input-wrapper {
+  position: relative;
+  flex: 1; /* input grows to take space */
+  min-width: 0; /* prevents overflow on small screens */
+  margin-right: 50px;
+}
+
+.search-input-wrapper i {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #9ca3af; /* gray-400 */
+  font-size: 16px;
+  pointer-events: none;
+}
+
+/* Search Input */
+#search-bar {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  height: 48px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  padding-left: 38px; /* space for icon */
+  padding-right: 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#search-bar:focus {
+  border-color: #dc2626; /* red-600 */
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.3);
+  outline: none;
+}
+
+/* Filter Button */
+#filter-btn {
+  flex-shrink: 0;
+  height: 48px;
+  width: 48px;
+  border: none;
+  border-radius: 8px;
+  background: #dc2626; /* red-600 */
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#filter-btn:hover {
+  background: #b91c1c; /* red-700 */
+  transform: scale(1.05);
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .search-container {
+    max-width: 100%;
+    padding: 0 8px;
+  }
+
+  #search-bar {
+    font-size: 14px;
+    height: 44px;
+    padding-left: 34px;
+  }
+
+  #filter-btn {
+    height: 44px;
+    width: 44px;
+    font-size: 16px;
+  }
+}
+
+/* Rules container */
+.rules-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* space between each card */
+}
+
+/* Individual rule card */
+.rule-item {
+  display: flex;
+  align-items: center;       /* number + text aligned in one line */
+  background: #fff;
+  border-left: 4px solid #2563eb; /* Blue accent */
+  padding: 16px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rule-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Number circle */
+.rule-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-right: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background: #2563eb; /* Tailwind blue-600 */
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Rule text */
+.rule-item p {
+  font-size: 1.05rem;
+  color: #374151; /* Gray-700 */
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+
+
+/* ===========================
+   Pet Card Overlay & Layout
+=========================== */
+
+/* Fullscreen overlay */
+#pet-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(10, 10, 10, 0.95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  animation: fadeIn 0.3s ease-in-out;
+  overflow: hidden; /* prevent outside page scroll */
+}
+
+/* Card container */
+.pet-card {
+  display: flex;
+  flex-direction: row; /* image left, details right */
+  width: 90vw;
+  height: 90vh;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  animation: slideUp 0.4s ease;
+  background: linear-gradient(135deg, #ffffff, #f4f6ff);
+}
+
+/* ===========================
+   Left: Pet Image
+=========================== */
+.pet-card-image {
+  width: 50%;
+  height: 100%;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.pet-card-image img {
+  object-fit: cover;
+  display: block;
+}
+
+/* ===========================
+   Right: Pet Details
+=========================== */
+.pet-card-details {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-left: 20px;
+  padding-bottom: 20px;
+  padding-right: 20px;
+  overflow-y: auto; /* details scroll independently */
+  background: linear-gradient(135deg, #fdfdfd, #e9ecff);
+}
+
+/* Scrollbar style (only inside details) */
+.pet-card-details::-webkit-scrollbar {
+  width: 8px;
+}
+.pet-card-details::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+.pet-card-details::-webkit-scrollbar-thumb {
+  background: #bbb;
+  border-radius: 4px;
+}
+.pet-card-details::-webkit-scrollbar-thumb:hover {
+  background: #888;
+}
+
+/* Sticky header */
+.pet-card-header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #fdfdfd, #e9ecff);
+  padding: 16px 0;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #dfe3ff;
+  z-index: 10;
+}
+.pet-card-header h2 {
+  margin: 0;
+  font-size: 2rem;
+  color: #091747;
+}
+.close-card {
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+}
+
+/* ===========================
+   Sections
+=========================== */
+.section-block h3 {
+  font-size: 1.1rem;
+  color: #091747;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+.section-block i {
+  color: #0c225c;
+}
+
+/* Subtitle */
+.pet-subtitle {
+  font-size: 1rem;
+  color: #555;
+  margin: 6px 0 12px;
+  line-height: 1.4;
+}
+.pet-subtitle i {
+  color: #091747;
+  margin-right: 6px;
+}
+
+/* Info grid (attributes) */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 20px;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+.info-grid div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #333;
+}
+.info-grid i {
+  color: #0c225c;
+}
+.info-grid .label {
+  font-weight: 600;
+  color: #091747;
+}
+.info-grid .value {
+  color: #444;
+}
+
+/* About & Description */
+.bio-section,
+.desc-section {
+  margin: 8px 0 14px;
+}
+.bio-section h3,
+.desc-section h3 {
+  font-size: 1.1rem;
+  color: #091747;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.bio-section p,
+.desc-section p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* ===========================
+   Badges
+=========================== */
+.pet-card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+.pet-card-badges .badge {
+  background: #091747;
+  color: #fff;
+  font-size: 0.8rem;
+  padding: 6px 10px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.pet-card-badges .badge i {
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+/* ===========================
+   Fee & Notes
+=========================== */
+.pet-card-fee {
+  font-weight: bold;
+  margin: 12px 0 6px;
+  font-size: 1.1rem;
+  color: #222;
+}
+.pet-card-fee i {
+  color: #0c225c;
+  margin-right: 6px;
+}
+.fee-note {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.4;
+}
+.fee-note i {
+  color: #0c225c;
+  margin-right: 6px;
+}
+
+/* ===========================
+   CTA Button
+=========================== */
+.proceed-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #091747, #0c225c);
+  color: #fff;
+  padding: 14px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  text-align: center;
+  margin-top: auto;
+  margin-bottom: 30px;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+.proceed-btn i {
+  margin-right: 8px;
+}
+.proceed-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #0c225c, #122d7a);
+}
+
+/* ===========================
+   Animations
+=========================== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* ===========================
+   Responsive Adjustments
+=========================== */
+@media (max-width: 1024px) {
+  .pet-card-header h2 {
+    font-size: 1.6rem;
+  }
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .pet-card {
+    flex-direction: column;
+    height: 90vh;
+    width: 90vw;
+  }
+  .pet-card-image {
+    width: 100%;
+    height: 40%;
+  }
+  .pet-card-image img {
+    object-fit: cover;
+  }
+  .pet-card-details {
+    width: 92%;
+    height: 60%;
+    overflow-y: auto;
+  }
+  .pet-card-header h2 {
+    font-size: 1.4rem;
+  }
+  .proceed-btn {
+    padding: 14px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pet-card-header h2 {
+    font-size: 1.2rem;
+  }
+  .section-block h3 {
+    font-size: 1rem;
+  }
+  .info-grid {
+    font-size: 0.9rem;
+  }
+  .bio-section p,
+  .desc-section p {
+    font-size: 0.9rem;
+  }
+  .proceed-btn {
+    font-size: 0.9rem;
+    padding: 10px 16px;
+  }
+}

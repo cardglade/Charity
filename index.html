@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic Meta -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nike Foundation - Empowering Change</title>
+  <meta name="description" content="Nike Foundation is dedicated to driving social change, empowering communities, and creating sustainable opportunities for people across the globe.">
+  <meta name="keywords" content="Nike Foundation, non-profit, donations, community empowerment, social change, USA charity, sustainable development">
+  <meta name="author" content="Nike Foundation">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#091747">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://nike-foundation.netlify.app/">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Favicons -->
+    <link rel="icon" href="https://placehold.co/32x32/E10000/fff?text=NIKE" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://placehold.co/180x180/E10000/fff?text=NIKE">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://placehold.co/32x32/E10000/fff?text=NIKE">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://placehold.co/16x16/E10000/fff?text=NIKE">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nike-foundation.netlify.app/">
+  <meta property="og:title" content="Nike Foundation - Empowering Change">
+  <meta property="og:description" content="Join Nike Foundation in driving social impact, supporting education, healthcare, and sustainable opportunities.">
+  <meta property="og:image" content="https://nike-foundation.netlify.app/images/og-image.jpg">
+  <meta property="og:site_name" content="Nike Foundation">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://nike-foundation.netlify.app/">
+  <meta name="twitter:title" content="Nike Foundation - Empowering Change">
+  <meta name="twitter:description" content="Nike Foundation empowers communities and creates sustainable opportunities through social change.">
+  <meta name="twitter:image" content="https://nike-foundation.netlify.app/images/og-image.jpg">
+
+  <!-- JSON-LD Schema (Organization + Website + Home WebPage + Social Links) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://nike-foundation.netlify.app/#organization",
+        "name": "Nike Foundation",
+        "url": "https://nike-foundation.netlify.app/",
+        "logo": "https://nike-foundation.netlify.app/images/logo.png",
+        "sameAs": [
+          "https://www.facebook.com/nikefoundation",
+          "https://www.twitter.com/nikefoundation",
+          "https://www.linkedin.com/company/nikefoundation",
+          "https://www.instagram.com/nikefoundation"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+1-202-555-0123",
+          "contactType": "Customer Support",
+          "email": "info@nikefoundation.org",
+          "areaServed": "US",
+          "availableLanguage": "English"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "123 Charity Lane",
+          "addressLocality": "New York",
+          "addressRegion": "NY",
+          "postalCode": "10001",
+          "addressCountry": "US"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://nike-foundation.netlify.app/#website",
+        "url": "https://nike-foundation.netlify.app/",
+        "name": "Nike Foundation",
+        "publisher": {
+          "@id": "https://nike-foundation.netlify.app/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://nike-foundation.netlify.app/search?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://nike-foundation.netlify.app/#webpage",
+        "url": "https://nike-foundation.netlify.app/",
+        "name": "Nike Foundation - Home",
+        "isPartOf": {
+          "@id": "https://nike-foundation.netlify.app/#website"
+        },
+        "about": {
+          "@id": "https://nike-foundation.netlify.app/#organization"
+        },
+        "description": "Nike Foundation is dedicated to driving social change, empowering communities, and creating sustainable opportunities."
+      }
+    ]
+  }
+  </script>
+  
+</head>
+<!-- Styles & Fonts -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<body>
+    <!-- Urgent Alert Bar -->
+<div class="urgent-alert">
+    <p id="alert-message" class="text-sm md:text-base font-semibold uppercase tracking-wide"></p>
+    <a id="alert-link" href="#" class="bg-white text-red-700 font-bold py-2 px-4 rounded-full text-xs md:text-sm hover:bg-gray-100 transition duration-300">
+        Donate Now
+    </a>
+</div>
+
+    <!-- Header -->
+    <header>
+        <!-- Logo and Title -->
+        <div class="flex items-center">
+            <img src="https://placehold.co/50x50/E10000/fff?text=NIKE" alt="Nike Foundation Logo" class="h-10 w-10 mr-3 rounded-full">
+            <h1 class="text-2xl font-bold" style="font-family: 'Inter', sans-serif;">Nike Foundation</h1>
+        </div>
+
+       <!-- Desktop Navigation -->
+<nav id="desktop-nav" class="md:flex space-x-6 items-center">
+    <a href="index.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Home</a>
+    <a href="about-us.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">About Us</a>
+    <a href="causes.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Our Causes</a>
+    <a href="gallery.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Gallery</a>
+    <a href="donations.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Donate</a>
+    <!-- <a href="adopt-pets.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Adopt & Love</a> -->
+</nav>
+
+<!-- Mobile Hamburger Menu -->
+<div class="md:hidden hamburger" id="hamburger-menu">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+</div>
+
+<!-- Mobile Navigation Overlay -->
+<nav class="mobile-menu" id="mobile-menu-overlay">
+    <a href="index.html" class="mobile-link">Home</a>
+    <a href="about-us.html" class="mobile-link">About Us</a>
+    <a href="causes.html" class="mobile-link">Our Causes</a>
+    <a href="gallery.html" class="mobile-link">Gallery</a>
+    <a href="donations.html" class="mobile-link">Donate</a>
+    <!-- <a href="adopt-pets.html" class="mobile-link">Adopt & Love</a> -->
+</nav>
+    </header>
+
+    <!-- Main Content for Home Page -->
+    <main>
+        <!-- Hero Section for Nike Foundation -->
+<div id="nike-hero-main" class="nike-hero-section">
+    <div class="nike-hero-overlay">
+        <div class="nike-hero-content">
+            <h1 class="nike-hero-title">Empower Communities</h1>
+            <p class="nike-hero-subtitle">
+                Since 2014, Nike Foundation has empowered communities through education, healthcare, 
+                disaster relief, and programs for women and youth, creating lasting impact around the world.
+            </p>
+            <div class="nike-hero-action-buttons">
+                <a href="donations.html" class="nike-hero-cta-primary">Make Donation</a>
+                <a href="about-us.html" class="nike-hero-cta-secondary">Discover More</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+        <!-- ============================
+     Partners & Endorsements
+============================= -->
+<section id="nike-partners-section">
+  <div class="nike-partners-container">
+    <h2 class="nike-partners-title">Our Partners & Endorsements</h2>
+    <p class="nike-partners-subtitle">
+      Trusted by leading global organizations supporting positive change.
+    </p>
+
+    <!-- Logos Carousel -->
+    <div class="nike-partners-logos-wrapper">
+      <div class="nike-partners-logos">
+        <div class="nike-partner-logo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft Philanthropies">
+        </div>
+        <div class="nike-partner-logo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google.org">
+        </div>
+        <div class="nike-partner-logo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/UNICEF_Logo.png/960px-UNICEF_Logo.png?20160601214920" alt="UNICEF">
+        </div>
+        <div class="nike-partner-logo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/American_Red_Cross_logo.svg/222px-American_Red_Cross_logo.svg.png" alt="Red Cross">
+        </div>
+        <div class="nike-partner-logo">
+          <img src="https://cdn.wfp.org/guides/ui/v1.0.0/assets/logos/standard/en/wfp-logo-standard-blue-en.svg" alt="World Food Programme">
+        </div>
+        <div class="nike-partner-logo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Charity_Navigator_logo.svg/576px-Charity_Navigator_logo.svg.png?20221114185423" alt="Charity Navigator">
+        </div>
+        <div class="nike-partner-logo">
+          <img src="https://www.globalgiving.org/img/logos/gg_horizontal_color_300.png" alt="GlobalGiving Verified">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     Crypto Accepted Section
+============================= -->
+<section id="crypto-accepted-section">
+  <div class="crypto-container">
+    <h2 class="crypto-title">We Accept Crypto Donations</h2>
+    <p class="crypto-subtitle">
+      Support our mission by donating with your preferred cryptocurrency. 
+      Safe, secure, and borderless giving.
+    </p>
+
+    <!-- Crypto Logos -->
+    <div class="crypto-logos-wrapper">
+      <div class="crypto-logos">
+        <div class="crypto-logo">
+          <img src="Images/bitcoin.png" alt="Bitcoin">
+          <span>Bitcoin (BTC)</span>
+        </div>
+        <div class="crypto-logo">
+          <img src="Images/tether.png" alt="Tether">
+          <span>Tether (USDT)</span>
+        </div>
+        <div class="crypto-logo">
+          <img src="Images/ethereum.png" alt="Ethereum">
+          <span>Ethereum (ETH)</span>
+        </div>
+        <div class="crypto-logo">
+          <img src="Images/usd-coin.png" alt="USD Coin">
+          <span>USD Coin (USDC)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===========================
+   How You Can Help Section
+=========================== -->
+<section id="nf-help-actions">
+  <div class="nf-help-container">
+    <h2 class="nf-help-title">How You Can Help</h2>
+    <p class="nf-help-intro">
+      At Nike Foundation, your support fuels impactful change. 
+      Whether through donations, spreading awareness, or contributing your expertise, 
+      every action counts. We embrace modern giving — especially through cryptocurrency.
+    </p>
+
+    <div class="nf-help-grid">
+      <!-- Card 1 -->
+      <div class="nf-help-card">
+        <h3>Crypto Donation</h3>
+        <p>
+          Support our mission directly with Bitcoin, Ethereum, or USDT. 
+          Cryptocurrency donations are secure, borderless, and empower us to reach communities 
+          faster. You can start with trusted apps such as <span>Binance</span>, 
+          <span>Coinbase</span>, or <span>Trust Wallet</span> to make giving easy, 
+          transparent, and truly global.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="nf-help-card">
+        <h3>Begin in Crypto</h3>
+        <p>
+          Getting started with crypto is simple and safe. You can visit a nearby 
+          <span>Crypto ATM</span>, or use applications like <span>Binance</span>, 
+          <span>KuCoin</span>, or <span>Trust Wallet</span>. Once purchased, donations can 
+          be sent instantly, ensuring your contribution makes an immediate and 
+          meaningful difference across communities.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="nf-help-card">
+        <h3>Grow the Impact</h3>
+        <p>
+          Share our mission with friends, colleagues, and your community. The more people 
+          who know about Nike Foundation, the greater the impact we can achieve. 
+          Every post, conversation, and share helps us connect resources with those 
+          who need them most, driving hope and lasting change together.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="nf-help-card">
+        <h3>Volunteer Today</h3>
+        <p>
+          From digital advocacy to on-the-ground support, your skills can help transform 
+          lives in powerful ways. Partner with us as a volunteer and be part of a global 
+          movement for good. Your time and energy can inspire others, multiply impact, 
+          and ensure we reach further than ever before, together as one.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- HTML -->
+<section id="nike-news-section">
+  <div class="nike-news-container">
+    <!-- Left Text -->
+    <div class="nike-news-text">
+      <h2 class="nike-news-title">The Latest from Nike Foundation</h2>
+      <p class="nike-news-subtitle">
+        Find the top resources and analysis you need to empower communities, support youth, 
+        and advocate for positive change worldwide.
+      </p>
+      <a href="#" class="nike-news-link">✦ FIND RESOURCES</a>
+    </div>
+
+    <!-- Right Carousel -->
+    <div class="nike-news-carousel">
+      <div class="nike-carousel-track" id="nike-carousel-track">
+        <div class="nike-news-card">
+          <img src="https://i.pinimg.com/736x/ae/74/4a/ae744a22b57b8cadb6bb1fd854585376.jpg" alt="Youth Project">
+          <h4>Youth Sports Campaign</h4>
+          <p class="nike-news-date">August 6, 2025</p>
+        </div>
+        <div class="nike-news-card">
+          <img src="https://i.pinimg.com/1200x/1f/bd/9f/1fbd9fbc7509447b0569a40acffd2120.jpg" alt="Education">
+          <h4>Education Initiatives</h4>
+          <p class="nike-news-date">August 5, 2025</p>
+        </div>
+        <div class="nike-news-card">
+          <img src="https://i.pinimg.com/1200x/16/f3/e6/16f3e65233e3995316eeba24b984228c.jpg" alt="Health Project">
+          <h4>Community Health Project</h4>
+          <p class="nike-news-date">August 3, 2025</p>
+        </div>
+        <div class="nike-news-card">
+          <img src="https://i.pinimg.com/736x/a6/3a/19/a63a19d854eda40041c3d475664720b5.jpg" alt="Innovation">
+          <h4>Innovation in Action</h4>
+          <p class="nike-news-date">August 1, 2025</p>
+        </div>
+      </div>
+
+      <!-- Pagination + Arrows -->
+      <div class="nike-carousel-controls">
+        <div id="nike-dots" class="nike-carousel-dots"></div>
+        <div class="nike-arrows">
+          <button id="nike-prev" class="nike-arrow">&#8592;</button>
+          <button id="nike-next" class="nike-arrow">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ============================
+   Aid Tracker Section
+   ============================ -->
+<section id="aid-progress-nikefoundation">
+  <div class="aid-progress-wrapper">
+    <div class="aid-progress-header">
+      <h2>Global Aid Tracker</h2>
+      <p>Real-time impact powered by your generosity — see how far your donations go in supporting healthcare worldwide.</p>
+    </div>
+
+    <div class="aid-progress-grid">
+      <!-- Stat 1 -->
+      <div class="aid-progress-card">
+        <h3>$1.37B</h3>
+        <p>Educational programs funded</p>
+      </div>
+
+      <!-- Stat 2 -->
+      <div class="aid-progress-card">
+        <h3>$183M</h3>
+        <p>Clean water access provided</p>
+      </div>
+
+      <!-- Stat 3 -->
+      <div class="aid-progress-card">
+        <h3>$3.62M</h3>
+        <p>Youth empowerment initiatives</p>
+      </div>
+
+      <!-- Stat 4 -->
+      <div class="aid-progress-card">
+        <h3>$19.8K</h3>
+        <p>Food relief projects supported</p>
+      </div>
+    </div>
+
+    <div class="aid-progress-footer">
+      <p>Every figure represents lives touched, communities strengthened, and hope restored. Your contribution makes this possible.</p>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+    </main>
+
+    <!-- ============================
+     Footer
+============================= -->
+<footer>
+  <div>
+    <!-- Left Section: Logo + Mission -->
+    <div class="footer-left">
+      <div class="footer-logo">
+        <img src="https://placehold.co/50x50/E10000/fff?text=NIKE" 
+             alt="Nike Foundation Logo">
+        <h3>Nike Foundation</h3>
+      </div>
+      <p>
+        Empowering communities, nurturing lives, transforming futures through sustainable impact.
+      </p>
+    </div>
+
+    <!-- Right Section: Socials + Navigation -->
+    <div class="footer-right">
+      <!-- Social Media -->
+<div class="footer-socials">
+  <a href="https://x.com/TheNikeFdn" aria-label="Twitter" target="_blank" rel="noopener">
+    <i class="fab fa-x-twitter"></i>
+  </a>
+  <a href="#" aria-label="YouTube" target="_blank" rel="noopener">
+    <i class="fab fa-youtube"></i>
+  </a>
+  <a href="https://t.me/+rWQXJfFnZPllYjg8" aria-label="Telegram" target="_blank" rel="noopener">
+    <i class="fab fa-telegram-plane"></i>
+  </a>
+  <a href="https://www.tiktok.com/@thenikefoundation" aria-label="TikTok" target="_blank" rel="noopener">
+    <i class="fab fa-tiktok"></i>
+  </a>
+</div>
+
+
+      <!-- Navigation -->
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="causes.html">Our Causes</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="donations.html">Donate</a>
+      </nav>
+
+      <!-- Copyright -->
+      <p>&copy; 2025 Nike Foundation. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <strong>We use cookies to improve your experience. By continuing to visit this site, you agree to our use of cookies.</strong>
+        <button id="accept-cookies">Accept</button>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+    <!-- JS Script -->
+    <script src="urgent-alert.js"></script>
+    <!-- JS Script -->
+    <script src="donations-seeking.js"></script>
+    <!-- Track site views -->
+    <script src="track-view.js"></script>
+</body>
+</html>

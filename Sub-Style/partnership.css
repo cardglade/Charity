@@ -1,0 +1,142 @@
+/* ============================
+   Partners & Endorsements
+============================= */
+#nike-partners-section {
+  background: linear-gradient(135deg, #f8f9fa, #ffffff);
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.nike-partners-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nike-partners-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.nike-partners-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 3rem;
+}
+
+.nike-partners-logos-wrapper {
+  overflow: hidden;
+  position: relative;
+}
+
+.nike-partners-logos {
+  display: flex;
+  gap: 4rem;
+  animation: nike-scroll-logos 20s linear infinite;
+}
+
+.nike-partner-logo {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 160px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.nike-partner-logo img {
+  max-height: 60px;
+  max-width: 140px;
+  object-fit: contain;
+  filter: grayscale(100%) brightness(0.8);
+  transition: all 0.3s ease;
+}
+
+.nike-partner-logo:hover img {
+  filter: grayscale(0%) brightness(1);
+  transform: scale(1.1);
+}
+
+/* Infinite Scrolling Animation */
+@keyframes nike-scroll-logos {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ============================
+   Responsive Adjustments
+============================= */
+
+/* Tablets and below (<= 768px) */
+@media (max-width: 768px) {
+  #nike-partners-section {
+    padding: 4rem 1.5rem;
+  }
+  .nike-partners-title {
+    font-size: 2rem;
+  }
+  .nike-partners-subtitle {
+    font-size: 1rem;
+    margin-bottom: 2.5rem;
+  }
+  .nike-partners-logos {
+    gap: 3rem;
+  }
+  .nike-partner-logo {
+    min-width: 130px;
+  }
+  .nike-partner-logo img {
+    max-height: 45px;
+    max-width: 110px;
+  }
+}
+
+/* Small phones (<= 480px) */
+@media (max-width: 480px) {
+  #nike-partners-section {
+    padding: 3rem 1rem;
+  }
+  .nike-partners-title {
+    font-size: 1.75rem;
+  }
+  .nike-partners-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+  }
+  .nike-partners-logos {
+    gap: 2rem;
+  }
+  .nike-partner-logo {
+    min-width: 110px;
+  }
+  .nike-partner-logo img {
+    max-height: 40px;
+    max-width: 95px;
+  }
+}
+
+/* Smallest phones (<= 360px) */
+@media (max-width: 360px) {
+  #nike-partners-section {
+    padding: 2.5rem 0.8rem;
+  }
+  .nike-partners-title {
+    font-size: 1.5rem;
+  }
+  .nike-partners-subtitle {
+    font-size: 0.85rem;
+    margin-bottom: 1.5rem;
+  }
+  .nike-partners-logos {
+    gap: 1.5rem;
+  }
+  .nike-partner-logo {
+    min-width: 95px;
+  }
+  .nike-partner-logo img {
+    max-height: 35px;
+    max-width: 80px;
+  }
+}

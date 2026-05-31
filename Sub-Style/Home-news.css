@@ -1,0 +1,207 @@
+/* Main Section */
+#nike-news-section {
+  padding: 50px 20px;
+  background: #fff;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+.nike-news-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+/* Left Text */
+.nike-news-text {
+  flex: 1;
+  max-width: 320px;
+}
+
+.nike-news-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.nike-news-subtitle {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.nike-news-link {
+  color: #007c91;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.nike-news-link:hover {
+  text-decoration: underline;
+}
+
+/* Carousel */
+.nike-news-carousel {
+  flex: 2;
+  overflow: hidden; /* Keep content inside */
+  position: relative;
+  max-width: 100%;
+}
+
+.nike-carousel-track {
+  display: flex;
+  transition: transform 0.4s ease;
+  gap: 30px;
+}
+
+/* Card Styles */
+.nike-news-card {
+  flex: 0 0 220px; /* default desktop size */
+  box-sizing: border-box;
+}
+
+.nike-news-card img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 8px;
+  border-radius: 10px;
+}
+
+.nike-news-card h4 {
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.nike-news-date {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* Controls */
+.nike-carousel-controls {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nike-carousel-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.nike-dot {
+  width: 18px;
+  height: 2px;
+  background: #ccc;
+  cursor: pointer;
+}
+.nike-dot.active {
+  background: #007c91;
+}
+
+.nike-arrows {
+  display: flex;
+  gap: 12px;
+}
+
+.nike-arrow {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #007c91;
+}
+
+/* ============================
+   Responsive Adjustments
+============================ */
+
+/* Tablets and below (<= 900px) */
+@media (max-width: 900px) {
+  .nike-news-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .nike-news-text {
+    max-width: 100%;
+  }
+
+  /* Carousel cards take more width on tablet */
+  .nike-news-card {
+    flex: 0 0 45%; /* two cards visible */
+  }
+}
+
+/* Mobile (<= 600px) */
+@media (max-width: 600px) {
+  /* Mobile: show one card at a time */
+  .nike-news-card {
+    flex: 0 0 100%;
+  }
+
+  .nike-carousel-track {
+    gap: 15px; /* reduce spacing for small screens */
+  }
+}
+
+/* Smallest phones (<= 360px) */
+@media (max-width: 360px) {
+  #nike-news-section {
+    padding: 35px 12px;
+  }
+
+  .nike-news-title {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+  }
+
+  .nike-news-subtitle {
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+    line-height: 1.4;
+  }
+
+  .nike-news-link {
+    font-size: 0.8rem;
+  }
+
+  .nike-news-card {
+    flex: 0 0 100%;
+  }
+
+  .nike-news-card img {
+    width: 160px;
+    height: 160px;
+    border-radius: 8px;
+  }
+
+  .nike-news-card h4 {
+    font-size: 0.9rem;
+  }
+
+  .nike-news-date {
+    font-size: 0.75rem;
+  }
+
+  .nike-carousel-track {
+    gap: 10px;
+  }
+
+  .nike-dot {
+    width: 14px;
+    height: 2px;
+  }
+
+  .nike-arrow {
+    font-size: 1rem;
+  }
+}

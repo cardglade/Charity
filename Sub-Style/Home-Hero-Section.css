@@ -1,0 +1,216 @@
+/* ========== Nike Hero Section ========== */
+.nike-hero-section {
+  width: 100%;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  background: 
+    linear-gradient(135deg, rgba(127, 29, 29, 0.6), rgba(185, 28, 28, 0.6)),
+    url('https://i.pinimg.com/1200x/06/11/e5/0611e5cb6f1e61782cbda985ef20c97a.jpg') center/cover no-repeat;
+  color: #fff;
+}
+
+.nike-hero-section::before {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 260px;
+  height: 260px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.nike-hero-section::after {
+  content: "";
+  position: absolute;
+  bottom: -80px;
+  left: -80px;
+  width: 320px;
+  height: 320px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.nike-hero-overlay {
+  width: 100%;
+  min-height: 90vh;
+  background: rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.nike-hero-content {
+  text-align: center;
+  padding: 0 2rem;
+  color: #fff;
+  animation: fadeInUp 1s ease forwards;
+  position: relative;
+  z-index: 2;
+}
+
+.nike-hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  color: #ffd700;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.nike-hero-subtitle {
+  font-size: 1.25rem;
+  font-weight: 400;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  color: #f2f2f2;
+  padding: 0 1rem;
+}
+
+.nike-hero-action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Primary CTA */
+.nike-hero-cta-primary {
+  flex: 1 1 200px;
+  max-width: 240px;
+  padding: 0.8rem 2rem;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 0.6rem;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  background-color: #ffd700;
+  color: #7f1d1d;
+  transition: all 0.3s ease;
+}
+
+.nike-hero-cta-primary:hover {
+  background-color: #e6c200;
+  transform: translateY(-3px);
+}
+
+/* Secondary CTA */
+.nike-hero-cta-secondary {
+  flex: 1 1 200px;
+  max-width: 240px;
+  padding: 0.8rem 2rem;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 0.6rem;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  background-color: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.nike-hero-cta-secondary:hover {
+  background-color: #fff;
+  color: #7f1d1d;
+  transform: translateY(-3px);
+}
+
+/* =========================
+   Responsive Breakpoints
+   ========================= */
+@media (max-width: 1024px) {
+  .nike-hero-title {
+    font-size: 2.4rem;
+  }
+  .nike-hero-subtitle {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .nike-hero-title {
+    font-size: 2rem;
+  }
+  .nike-hero-subtitle {
+    font-size: 1rem;
+  }
+  .nike-hero-action-buttons {
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%; /* container width added */
+    max-width: 400px; /* optional limit */
+    align-items: center;
+  }
+  .nike-hero-cta-primary,
+  .nike-hero-cta-secondary {
+    flex: 1 1 85%; /* width relative to container */
+    max-width: 85%;
+  }
+}
+
+@media (max-width: 480px) {
+  .nike-hero-title {
+    font-size: 1.7rem;
+  }
+  .nike-hero-subtitle {
+    font-size: 0.9rem;
+  }
+  .nike-hero-action-buttons {
+    width: 100%;
+    max-width: 400px;
+    align-items: center;
+  }
+  .nike-hero-cta-primary,
+  .nike-hero-cta-secondary {
+    flex: 1 1 90%;
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 360px) {
+  .nike-hero-title {
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+  .nike-hero-subtitle {
+    font-size: 0.85rem;
+    margin-bottom: 1.5rem;
+    padding: 0 1rem;
+  }
+  .nike-hero-action-buttons {
+    width: 100%;
+    max-width: 360px; /* container width for tiny screens */
+    align-items: center;
+  }
+  .nike-hero-cta-primary,
+  .nike-hero-cta-secondary {
+    flex: 1 1 95%;
+    max-width: 95%;
+  }
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

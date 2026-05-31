@@ -1,0 +1,234 @@
+/* ===========================
+   Nike Email Subscription Styles
+   =========================== */
+
+/* Section Base */
+#nike-subscribe-elite {
+  background: linear-gradient(135deg, #7f1d1d, #b91c1c); /* Deep rich red gradient like gallery hero */
+  color: #fff;
+  padding: 4rem 1.5rem;
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* Decorative overlay circles */
+#nike-subscribe-elite::before {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 260px;
+  height: 260px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+#nike-subscribe-elite::after {
+  content: "";
+  position: absolute;
+  bottom: -80px;
+  left: -80px;
+  width: 320px;
+  height: 320px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+/* Container */
+.nike-subscribe-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem; /* spacing between text and form */
+  z-index: 1; /* above overlay circles */
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Text Content */
+.nike-subscribe-text-wrapper {
+  flex: 1 1 400px;
+  padding: 1rem;
+}
+
+.nike-subscribe-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.nike-subscribe-text {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* Form Wrapper */
+.nike-subscribe-form-wrapper {
+  flex: 1 1 400px;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+/* Form */
+.nike-subscribe-form {
+  display: flex;
+  align-items: stretch; /* make input and button same height */
+  gap: 1rem; /* space between input and button */
+}
+
+/* Input wrapper */
+.nike-subscribe-input-wrapper {
+  position: relative;
+  flex: 1; /* input takes remaining space */
+}
+
+.nike-subscribe-input-wrapper i {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+/* Input field */
+.nike-subscribe-input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 2.5rem;
+  border-radius: 50px;
+  border: 2px solid #fff;
+  font-size: 1rem;
+  outline: none;
+  background-color: #fff;
+  color: #7f1d1d;
+  box-sizing: border-box;
+}
+
+/* Button with height equal to input width (square) */
+.nike-subscribe-btn {
+  width: auto;
+  min-width: 0;
+  height: auto;
+  padding: 0; /* reset padding */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: none;
+  background-color: #ff6f00;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1.2rem;
+  box-sizing: border-box;
+}
+
+/* Use JS or CSS to make the button a square based on input height */
+.nike-subscribe-form .nike-subscribe-btn {
+  height: 100%; /* same as input height */
+  aspect-ratio: 1 / 1; /* maintain square */
+}
+
+.nike-subscribe-btn:hover {
+  background-color: #e65c00;
+}
+
+/* Feedback Message */
+.nike-subscribe-feedback {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #ffd700;
+}
+
+/* =========================
+   Responsive Styles
+   ========================= */
+
+@media (max-width: 1024px) {
+  .nike-subscribe-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nike-subscribe-text-wrapper,
+  .nike-subscribe-form-wrapper {
+    width: 100%;
+    padding: 1rem 0;
+  }
+
+  .nike-subscribe-form {
+    justify-content: center;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .nike-subscribe-title {
+    font-size: 2rem;
+  }
+
+  .nike-subscribe-text {
+    font-size: 1rem;
+  }
+
+  .nike-subscribe-input {
+    font-size: 0.95rem;
+    padding: 0.6rem 1rem 0.6rem 2.5rem;
+  }
+
+  .nike-subscribe-btn {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nike-subscribe-title {
+    font-size: 1.75rem;
+  }
+
+  .nike-subscribe-text {
+    font-size: 0.9rem;
+  }
+
+  .nike-subscribe-input {
+    font-size: 0.9rem;
+    padding: 0.5rem 0.75rem 0.5rem 2.5rem;
+  }
+
+  .nike-subscribe-btn {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 360px) {
+  #nike-subscribe-elite {
+    padding: 3rem 1rem;
+  }
+
+  .nike-subscribe-title {
+    font-size: 1.5rem;
+  }
+
+  .nike-subscribe-text {
+    font-size: 0.85rem;
+  }
+
+  .nike-subscribe-input {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.5rem 0.5rem 2.5rem;
+  }
+
+  .nike-subscribe-btn {
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,120 @@
+/* Key Figures */
+#key-figures {
+  background: #fff;
+  padding: 5rem 1rem;
+  text-align: center;
+}
+
+.figures-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+}
+
+.figures-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.figure-card {
+  background: #f9f9f9;
+  border-radius: 1rem;
+  padding: 2rem 1rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+  transition: transform .3s, background .3s;
+}
+
+.figure-card:hover {
+  transform: translateY(-6px);
+  background: #fff;
+}
+
+.figure-card h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #e10000;
+  margin-bottom: 0.5rem;
+}
+
+.figure-card p {
+  font-size: 1rem;
+  color: #444;
+}
+
+/* ===================== Responsive ===================== */
+
+/* Tablets (768px and below) */
+@media (max-width: 768px) {
+  #key-figures {
+    padding: 3.5rem 1rem;
+  }
+  .figures-title {
+    font-size: 1.75rem;
+    margin-bottom: 2.5rem;
+  }
+  .figures-grid {
+    grid-template-columns: repeat(2, 1fr); /* Force 2 columns */
+    gap: 1.8rem;
+  }
+  .figure-card {
+    padding: 1.5rem 1rem;
+  }
+  .figure-card h2 {
+    font-size: 1.6rem;
+  }
+  .figure-card p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile Large (480px and below) */
+@media (max-width: 480px) {
+  #key-figures {
+    padding: 3rem 0.8rem;
+  }
+  .figures-title {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .figures-grid {
+    grid-template-columns: repeat(2, 1fr); /* Stay 2x2 */
+    gap: 1.5rem;
+  }
+  .figure-card {
+    padding: 1.3rem 0.8rem;
+  }
+  .figure-card h2 {
+    font-size: 1.4rem;
+  }
+  .figure-card p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Mobile Small (360px and below) */
+@media (max-width: 360px) {
+  #key-figures {
+    padding: 2.5rem 0.6rem;
+  }
+  .figures-title {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+  }
+  .figures-grid {
+    grid-template-columns: repeat(2, 1fr); /* Still 2 columns */
+    gap: 1rem;
+  }
+  .figure-card {
+    padding: 1rem 0.6rem;
+    border-radius: 0.8rem;
+  }
+  .figure-card h2 {
+    font-size: 1.2rem;
+  }
+  .figure-card p {
+    font-size: 0.85rem;
+  }
+}

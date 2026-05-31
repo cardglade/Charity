@@ -1,0 +1,222 @@
+/* ============ Funds Transparency (Nike Foundation) ============ */
+.nf-funds-wrapper {
+  padding: 3.5rem 1rem;
+  background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
+}
+
+.nf-funds-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nf-funds-title {
+  text-align: center;
+  font-size: clamp(1.75rem, 2.2vw, 2.25rem);
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.nf-funds-subtitle {
+  text-align: center;
+  color: #4b5563;
+  margin-bottom: 1.75rem;
+  font-size: 1.05rem;
+}
+
+/* Summary cards */
+.nf-funds-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .nf-funds-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+.nf-funds-card {
+  position: relative;
+  background: #0f172a; /* slate-900 */
+  color: #f8fafc;      /* slate-50 */
+  border-radius: 1rem;
+  padding: 1.25rem 1.25rem 1.1rem;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.18);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.nf-funds-card::after {
+  content: "";
+  position: absolute;
+  inset: -2px -2px auto auto;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(120px 120px at 85% -10%, rgba(255,255,255,0.18), rgba(255,255,255,0) 60%);
+  transform: rotate(12deg);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.nf-funds-card .nf-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  padding: .35rem .6rem;
+  border-radius: 999px;
+  margin-bottom: .6rem;
+}
+
+.nf-funds-card.usdt .nf-tag { background: rgba(16,185,129,.15); color: #10b981; } /* emerald */
+.nf-funds-card.btc  .nf-tag { background: rgba(245,158,11,.18); color: #f59e0b; } /* amber  */
+.nf-funds-card.eth  .nf-tag { background: rgba(99,102,241,.18); color: #6366f1; } /* indigo */
+
+.nf-funds-card .nf-amount {
+  font-size: clamp(1.4rem, 2.4vw, 1.8rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.nf-funds-card .nf-meta {
+  margin-top: .35rem;
+  font-size: .9rem;
+  color: #cbd5e1;
+}
+
+/* Table */
+.nf-funds-table-wrap {
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,.06);
+}
+
+.nf-funds-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 720px;
+}
+
+.nf-funds-table thead th {
+  position: sticky;
+  top: 0;
+  background: #111827;
+  color: #f9fafb;
+  text-align: left;
+  padding: 0.9rem 1rem;
+  font-weight: 700;
+  font-size: .95rem;
+  letter-spacing: .02em;
+  z-index: 1;
+}
+
+.nf-funds-table tbody td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #f1f5f9;
+  color: #111827;
+  vertical-align: top;
+  background: #fff;
+}
+
+.nf-funds-table tbody tr:hover td {
+  background: #f8fafc;
+}
+
+.nf-funds-table tfoot td {
+  padding: 0.95rem 1rem;
+  background: #f3f4f6;
+  color: #111827;
+  font-weight: 700;
+  border-top: 2px solid #e5e7eb;
+}
+
+/* Totals row chips */
+.nf-total-chip {
+  display: inline-block;
+  margin-right: .6rem;
+  margin-bottom: .35rem;
+  padding: .35rem .6rem;
+  border-radius: 999px;
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+.nf-total-chip.usdt { background: rgba(16,185,129,.15); color: #065f46; }
+.nf-total-chip.btc  { background: rgba(245,158,11,.18); color: #92400e; }
+.nf-total-chip.eth  { background: rgba(99,102,241,.18); color: #3730a3; }
+
+/* Utility */
+.whitespace-nowrap { white-space: nowrap; }
+
+/* ============================
+   Smallest Devices (<= 360px)
+============================= */
+@media (max-width: 360px) {
+  .nf-funds-wrapper {
+    padding: 1.8rem 0.5rem;
+  }
+
+  .nf-funds-title {
+    font-size: 1.3rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .nf-funds-subtitle {
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+  }
+
+  .nf-funds-summary {
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .nf-funds-card {
+    padding: 0.9rem 0.75rem 0.8rem;
+    border-radius: 0.6rem;
+  }
+
+  .nf-funds-card .nf-tag {
+    font-size: 0.6rem;
+    padding: 0.2rem 0.45rem;
+  }
+
+  .nf-funds-card .nf-amount {
+    font-size: 1rem;
+  }
+
+  .nf-funds-card .nf-meta {
+    font-size: 0.7rem;
+  }
+
+  .nf-funds-table-wrap {
+    border-radius: 0.6rem;
+  }
+
+  .nf-funds-table thead th {
+    font-size: 0.75rem;
+    padding: 0.55rem 0.65rem;
+  }
+
+  .nf-funds-table tbody td {
+    font-size: 0.75rem;
+    padding: 0.55rem 0.65rem;
+  }
+
+  .nf-funds-table tfoot td {
+    font-size: 0.75rem;
+    padding: 0.55rem;
+  }
+
+  .nf-total-chip {
+    font-size: 0.65rem;
+    padding: 0.2rem 0.4rem;
+    margin-right: 0.3rem;
+  }
+}

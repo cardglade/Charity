@@ -1,0 +1,77 @@
+/* Gallery Section */
+.gallery-grid {
+    display: grid; /* Equivalent to Tailwind grid */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive grid columns */
+    gap: 24px; /* Equivalent to Tailwind gap-6 */
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 280px; /* Slightly larger fixed height */
+    object-fit: cover;
+    border-radius: 12px; /* Equivalent to Tailwind rounded-lg */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 
+                0 2px 4px -1px rgba(0, 0, 0, 0.06); /* Tailwind shadow-md */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Tailwind transition-shadow */
+}
+
+.gallery-item img:hover {
+    transform: scale(1.03); /* More noticeable scale */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 
+                0 4px 6px -2px rgba(0, 0, 0, 0.05); /* Tailwind hover:shadow-xl */
+}
+
+.gallery-item p {
+    margin-top: 8px; /* Tailwind mt-2 */
+    font-size: 0.95rem;
+    color: #4b5563; /* Tailwind text-gray-600 */
+    text-align: center;
+}
+
+/* ===================== */
+/* Responsive Adjustments */
+/* ===================== */
+
+/* For devices ≤ 768px (tablets & small screens) */
+@media (max-width: 768px) {
+    .gallery-grid {
+        gap: 16px; /* Reduce spacing */
+    }
+    .gallery-item img {
+        height: 220px; /* Scale down height */
+        border-radius: 10px;
+    }
+    .gallery-item p {
+        font-size: 0.9rem;
+    }
+}
+
+/* For devices ≤ 480px (small phones) */
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Smaller columns */
+        gap: 12px;
+    }
+    .gallery-item img {
+        height: 180px;
+        border-radius: 8px;
+    }
+    .gallery-item p {
+        font-size: 0.85rem;
+    }
+}
+
+/* For devices ≤ 360px (smallest phones) */
+@media (max-width: 360px) {
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); /* Fit smaller screens */
+        gap: 10px;
+    }
+    .gallery-item img {
+        height: 150px; /* Compact height */
+        border-radius: 6px;
+    }
+    .gallery-item p {
+        font-size: 0.8rem;
+    }
+}

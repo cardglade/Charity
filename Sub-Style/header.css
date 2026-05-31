@@ -1,0 +1,216 @@
+/* ===========================
+   Header & Navigation Styles
+=========================== */
+header {
+    background-color: #fff;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+    padding: 16px 24px 6px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 44px;
+    left: 0;
+    width: 100%;
+    z-index: 40;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+header .flex.items-center {
+    display: flex;
+    align-items: center;
+}
+
+header .flex.items-center img {
+    height: 40px;
+    width: 40px;
+    margin-right: 12px;
+    border-radius: 9999px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+header h1.text-2xl {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+/* Desktop Navigation */
+#desktop-nav {
+    display: none; /* hide on small devices */
+    gap: 1.5rem;
+    align-items: center;
+}
+
+#desktop-nav a {
+    text-decoration: none;
+    color: #4a4a4a;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: color 0.3s ease;
+    font-weight: 500;
+}
+
+#desktop-nav a:hover {
+    color: #dc2626;
+}
+
+/* Hamburger Menu (Mobile) */
+.hamburger {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 20px;
+    position: relative;
+    z-index: 100;
+}
+
+.hamburger .bar {
+    width: 100%;
+    height: 3px;
+    background-color: #1a1a1a;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.hamburger.open .bar:nth-child(1) {
+    transform: translateY(8.5px) rotate(45deg);
+}
+
+.hamburger.open .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.open .bar:nth-child(3) {
+    transform: translateY(-8.5px) rotate(-45deg);
+}
+
+/* Mobile Menu Overlay */
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 300px;
+    height: 100%;
+    background-color: #fff;
+    box-shadow: -4px 0 20px rgba(0,0,0,0.3);
+    transition: right 0.3s ease;
+    z-index: 90;
+    padding-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+}
+
+.mobile-menu.open {
+    right: 0;
+    overflow: hidden;
+}
+
+.mobile-menu a {
+    padding: 18px 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 1.2rem;
+    color: #333;
+    transition: background-color 0.2s ease;
+    border-bottom: 1px solid #eee;
+    text-decoration: none;
+}
+
+.mobile-menu a:last-child {
+    border-bottom: none;
+}
+
+.mobile-menu a:hover {
+    background-color: #f0f0f0;
+}
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+/* ============================
+   Responsive Adjustments
+============================ */
+
+/* Medium devices (md, ≥768px) */
+@media (min-width: 768px) {
+    #desktop-nav {
+        display: flex; /* show desktop nav on medium+ screens */
+    }
+    .hamburger {
+        display: none;
+    }
+    .mobile-menu {
+        display: none;
+    }
+}
+
+/* Small screens (≤480px) */
+@media (max-width: 480px) {
+    header {
+        padding: 12px 16px 6px 16px;
+        top: 40px;
+    }
+    header .flex.items-center img {
+        height: 34px;
+        width: 34px;
+        margin-right: 8px;
+    }
+    header h1.text-2xl {
+        font-size: 1.25rem;
+    }
+    .hamburger {
+        width: 26px;
+        height: 18px;
+    }
+    .hamburger .bar {
+        height: 2.5px;
+    }
+    .mobile-menu {
+        width: 85%;
+        padding-top: 80px;
+    }
+    .mobile-menu a {
+        font-size: 1.05rem;
+        padding: 14px 16px;
+    }
+}
+
+/* Very small devices (≤360px) */
+@media (max-width: 360px) {
+    header {
+        padding: 10px 12px 6px 12px;
+        top: 40px;
+    }
+    header .flex.items-center img {
+        height: 30px;
+        width: 30px;
+        margin-right: 6px;
+    }
+    header h1.text-2xl {
+        font-size: 1.1rem;
+    }
+    .hamburger {
+        width: 24px;
+        height: 16px;
+    }
+    .hamburger .bar {
+        height: 2px;
+    }
+    .mobile-menu {
+        width: 90%;
+        padding-top: 70px;
+    }
+    .mobile-menu a {
+        font-size: 0.95rem;
+        padding: 12px 14px;
+    }
+}

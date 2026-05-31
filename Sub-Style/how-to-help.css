@@ -1,0 +1,226 @@
+/* ===========================
+   How You Can Help Styles
+=========================== */
+#nf-help-actions {
+  background: linear-gradient(135deg, #091747, #143d73);
+  color: #fff;
+  padding: 4rem 1.2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+#nf-help-actions::before {
+  content: "";
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 250px;
+  height: 250px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.nf-help-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.nf-help-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  background: linear-gradient(to right, #ffffff, #d6e4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nf-help-intro {
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #e3e8f0;
+}
+
+.nf-help-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cards in a row */
+  gap: 3rem; /* increased spacing between cards */
+  justify-items: center;
+}
+
+.nf-help-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 1.5rem;
+  padding: 1.8rem;
+  text-align: left;
+  transition: all 0.4s ease;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 220px; /* reduced card width for more space on large devices */
+}
+
+.nf-help-card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.nf-help-card img {
+  width: 45px;
+  margin-bottom: 0.8rem;
+  filter: brightness(0) invert(1);
+}
+
+.nf-help-card h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  color: #ffffff;
+}
+
+.nf-help-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #dce2f0;
+}
+
+.nf-help-card span {
+  color: #4fc3f7;
+  font-weight: 600;
+}
+
+/* --- Responsive Scaling --- */
+@media (max-width: 1024px) {
+  .nf-help-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .nf-help-card {
+    max-width: 260px; /* slightly bigger cards */
+  }
+}
+
+@media (max-width: 768px) {
+  #nf-help-actions {
+    padding: 3rem 1rem;
+  }
+
+  .nf-help-title {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  .nf-help-intro {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .nf-help-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); /* bigger cards */
+    gap: 1.5rem;
+    justify-items: center;
+  }
+
+  .nf-help-card {
+    padding: 1.6rem;
+    text-align: center;
+    max-width: 280px;
+  }
+
+  .nf-help-card img {
+    width: 42px;
+    margin-bottom: 0.6rem;
+  }
+
+  .nf-help-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .nf-help-card p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #nf-help-actions {
+    padding: 2rem 0.6rem; /* reduced padding to accommodate bigger cards */
+  }
+
+  .nf-help-title {
+    font-size: 1.6rem;
+  }
+
+  .nf-help-intro {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .nf-help-grid {
+    grid-template-columns: 1fr; /* full width cards */
+    gap: 1rem;
+  }
+
+  .nf-help-card {
+    padding: 1.5rem;
+    max-width: 95%; /* almost full width */
+    text-align: center;
+  }
+
+  .nf-help-card img {
+    width: 38px;
+    margin-bottom: 0.5rem;
+  }
+
+  .nf-help-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .nf-help-card p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 360px) {
+  #nf-help-actions {
+    padding: 1.5rem 0.5rem; /* further reduced padding */
+  }
+
+  .nf-help-title {
+    font-size: 1.4rem;
+  }
+
+  .nf-help-intro {
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+  }
+
+  .nf-help-grid {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .nf-help-card {
+    padding: 1.3rem;
+    max-width: 100%; /* full width cards */
+    text-align: center;
+  }
+
+  .nf-help-card img {
+    width: 35px;
+    margin-bottom: 0.5rem;
+  }
+
+  .nf-help-card h3 {
+    font-size: 1rem;
+  }
+
+  .nf-help-card p {
+    font-size: 0.85rem;
+  }
+}

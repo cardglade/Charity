@@ -1,0 +1,1507 @@
+/* ===========================
+   Donation Section Styles
+   Premium Professional Design
+=========================== */
+
+.hidden {
+  display: none !important;
+}
+
+#donations-content {
+  padding: 2rem 1rem;
+  background: #fafafa;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#donations-content .donation-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* ===========================
+   Left Message
+=========================== */
+#donations-content .donation-message {
+  text-align: left;
+  max-width: 600px;
+  flex: 1;
+}
+
+#donations-content .donation-header {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+#donations-content .donation-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #374151;
+}
+
+/* ===========================
+   Right Form Container
+=========================== */
+#donations-content .donation-forms {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 500px;
+  flex: 1;
+  box-sizing: border-box;
+}
+
+#donations-content .form-group {
+  margin-bottom: 1.25rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#donations-content label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.4rem;
+  color: #1f2937;
+}
+
+/* ===========================
+   Amount Buttons Styling
+=========================== */
+.donation-amounts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+}
+
+#donations-content .btn-amount-select {
+  flex: 1 1 calc(33.333% - 0.8rem);
+  padding: 0.85rem 1rem;
+  background: linear-gradient(135deg, #f9fafb, #e5e7eb);
+  border: 2px solid transparent;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1f2937;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+}
+
+#donations-content .btn-amount-select:last-child {
+  flex: 1 1 100%;
+}
+
+#donations-content .btn-amount-select:hover,
+#donations-content .btn-amount-select:focus {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: #fff;
+  border-color: #ef4444;
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 6px 12px rgba(239, 68, 68, 0.25);
+}
+
+#donations-content .btn-amount-select:active {
+  transform: translateY(0) scale(0.98);
+  box-shadow: 0 3px 8px rgba(239, 68, 68, 0.3);
+}
+
+/* ===========================
+   Input Fields
+=========================== */
+#donations-content input,
+#donations-content select {
+  width: 100%;
+  max-width: 100%;
+  padding: 0.75rem 0.9rem;
+  border-radius: 0.75rem;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+#donations-content input:focus,
+#donations-content select:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+  outline: none;
+}
+
+#donations-content .form-group.relative {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+#donations-content .input-icon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #6b7280;
+  font-size: 0.95rem;
+  pointer-events: none;
+}
+
+#donations-content #donation-amount {
+  padding-left: 2rem;
+  box-sizing: border-box;
+}
+
+/* ===========================
+   Buttons Wrapper
+=========================== */
+#donations-content .btn-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 1.25rem;
+}
+
+/* ===========================
+   Primary Button
+=========================== */
+#donations-content .btn-primary {
+  background: #ef4444;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.85rem 1rem;
+  border-radius: 0.75rem;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+#donations-content .btn-primary i {
+  font-size: 0.95rem;
+  margin-right: 0.4rem;
+}
+
+#donations-content .btn-primary:hover {
+  background: #dc2626;
+}
+
+/* ===========================
+   Secondary Button
+=========================== */
+#donations-content .btn-secondary {
+  background: #e5e7eb;
+  color: #111827;
+  font-weight: 600;
+  padding: 0.85rem 1rem;
+  border-radius: 0.75rem;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+#donations-content .btn-secondary i {
+  font-size: 0.95rem;
+  margin-right: 0.4rem;
+}
+
+#donations-content .btn-secondary:hover {
+  background: #d1d5db;
+}
+
+/* ===========================
+   Wallet / QR Section
+=========================== */
+#donations-content .text-center {
+  text-align: center;
+}
+
+#donations-content #donation-form-step-3 .bg-gray-100 {
+  background: #f9fafb;
+}
+
+#donations-content #qr-code-img {
+  border-radius: 0.75rem;
+  border: 4px solid #e5e7eb;
+  max-width: 100%;
+}
+
+/* ===========================
+   Wallet Address Container
+=========================== */
+#donations-content .wallet-address {
+  background: #f3f4f6;
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  box-sizing: border-box;
+  gap: 0.5rem;
+  position: relative;
+}
+
+/* Wallet Address Text */
+#donations-content .wallet-address .address-text {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: "Courier New", monospace;
+  font-size: 0.85rem;
+  color: #111827;
+}
+
+/* Copy Button */
+#donations-content .wallet-address .copy-btn {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0.4rem 0.5rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #6b7280;
+  transition: all 0.25s ease;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+#donations-content .wallet-address .copy-btn:hover {
+  background: #ef4444;
+  color: #fff;
+  border-color: #ef4444;
+  transform: translateY(-1px) scale(1.05);
+  box-shadow: 0 4px 10px rgba(239, 68, 68, 0.25);
+}
+
+/* Floating Copy Hint */
+#donations-content .wallet-address .copy-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#donations-content .wallet-address .copy-hint {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111827;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 0.4rem;
+  white-space: nowrap;
+  text-align: center;
+  animation: bouncePause 3s infinite;
+  z-index: 1;
+}
+
+/* Arrow under hint */
+#donations-content .wallet-address .copy-hint::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: #111827 transparent transparent transparent;
+}
+
+/* Bounce + Pause Animation */
+@keyframes bouncePause {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  40% {
+    transform: translateX(-50%) translateY(-12px);
+  }
+  60% {
+    transform: translateX(-50%) translateY(-6px);
+  }
+}
+
+
+/* ===========================
+   Proof Upload
+=========================== */
+#donations-content #proof-upload {
+  background: #fff;
+  cursor: pointer;
+}
+
+#donations-content #proof-preview-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* ===========================
+   Success Message
+=========================== */
+#donations-content #donation-success-message {
+  font-size: 0.95rem;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem;
+  border-radius: 0.75rem;
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #10b981;
+}
+
+/* ===========================
+   Responsive Layout
+=========================== */
+@media (min-width: 1024px) {
+  #donations-content .donation-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  #donations-content .donation-message {
+    padding-right: 1.5rem;
+    flex: 1;
+  }
+
+  #donations-content .donation-forms {
+    flex: 1;
+  }
+}
+
+/* ===========================
+   Step Tracker
+=========================== */
+#donations-content .donation-steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#donations-content .donation-steps .step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  position: relative;
+  text-align: center;
+}
+
+#donations-content .donation-steps .step span {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #374151;
+  margin-bottom: 0.4rem;
+  transition: all 0.3s ease;
+}
+
+#donations-content .donation-steps .step.active span,
+#donations-content .donation-steps .step.completed span {
+  background: #ef4444;
+  color: #fff;
+}
+
+#donations-content .donation-steps .step p {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* Line between steps */
+#donations-content .donation-steps .line {
+  flex: 1;
+  height: 2px;
+  background: #e5e7eb;
+  margin: 0 0.4rem;
+}
+
+#donations-content .donation-steps .step.completed ~ .line {
+  background: #ef4444;
+}
+
+/* ===========================
+   Step Tracker Description
+=========================== */
+#donations-content .donation-steps-text {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+#donations-content .donation-steps-text h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.4rem;
+}
+
+#donations-content .donation-steps-text p {
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+/* ===========================
+   Bottom Notice
+=========================== */
+#donations-content .donation-bottom-notice {
+  text-align: left;
+  margin-top: 1.5rem;
+  padding: 0.8rem;
+  background: #fff7ed;
+  border: 1px solid #fdba74;
+  border-radius: 0.75rem;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 1.5px 6px rgba(0, 0, 0, 0.05);
+}
+
+#donations-content .donation-notice-inner {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+#donations-content .donation-bottom-notice .notice-icon {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+#donations-content .donation-bottom-notice .notice-text {
+  flex: 1;
+}
+
+#donations-content .donation-bottom-notice h4 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #c2410c;
+  margin-bottom: 0.2rem;
+}
+
+#donations-content .donation-bottom-notice p {
+  font-size: 0.75rem;
+  color: #7c2d12;
+  line-height: 1.3;
+}
+
+/* ===========================
+   Small Devices Scaling
+=========================== */
+@media (max-width: 768px) {
+  #donations-content {
+    padding: 1.8rem 0.5rem; /* reduced left/right */
+  }
+
+  #donations-content .donation-header {
+    text-align: center;
+    font-size: 1.8rem;
+  }
+
+  #donations-content .donation-text {
+    text-align: center;
+    font-size: 0.95rem;
+  }
+
+  #donations-content .donation-forms {
+    padding: 1.5rem; /* reduced */
+  }
+
+  #donations-content .btn-amount-select {
+    padding: 0.65rem 0.75rem; /* reduced */
+    font-size: 0.9rem;
+    border-radius: 0.35rem; /* reduced */
+  }
+
+  #donations-content input,
+  #donations-content select {
+    padding: 0.55rem 0.7rem; /* reduced */
+    font-size: 0.9rem;
+    border-radius: 0.35rem;
+  }
+
+  #donations-content .btn-primary,
+  #donations-content .btn-secondary {
+    padding: 0.65rem 0.75rem;
+    font-size: 0.9rem;
+    border-radius: 0.35rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #donations-content {
+    padding: 1.3rem 0.4rem; /* tighter sides */
+  }
+
+  #donations-content .donation-header {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  #donations-content .donation-text {
+    font-size: 0.9rem;
+    text-align: center;
+  }
+
+  #donations-content .donation-forms {
+    padding: 1.2rem;
+  }
+
+  #donations-content .btn-amount-select {
+    flex: 1 1 calc(33.333% - 0.5rem);
+    padding: 0.55rem 0.65rem;
+    font-size: 0.85rem;
+    border-radius: 0.3rem;
+  }
+
+  #donations-content .btn-amount-select:last-child {
+    flex: 1 1 100%;
+  }
+
+  #donations-content input,
+  #donations-content select {
+    padding: 0.5rem 0.65rem;
+    font-size: 0.85rem;
+    border-radius: 0.3rem;
+  }
+
+  #donations-content .btn-primary,
+  #donations-content .btn-secondary {
+    padding: 0.55rem 0.65rem;
+    font-size: 0.85rem;
+    border-radius: 0.3rem;
+  }
+}
+
+@media (max-width: 360px) {
+  #donations-content {
+    padding: 1rem 0.35rem; /* even tighter sides */
+  }
+
+  #donations-content .donation-header {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  #donations-content .donation-text {
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  #donations-content .donation-forms {
+    padding: 1rem;
+  }
+
+  #donations-content .btn-amount-select {
+    flex: 1 1 calc(33.333% - 0.4rem);
+    padding: 0.45rem 0.55rem;
+    font-size: 0.8rem;
+    border-radius: 0.25rem;
+  }
+
+  #donations-content .btn-amount-select:last-child {
+    flex: 1 1 100%;
+  }
+
+  #donations-content input,
+  #donations-content select {
+    padding: 0.45rem 0.55rem;
+    font-size: 0.8rem;
+    border-radius: 0.25rem;
+  }
+
+  #donations-content .btn-primary,
+  #donations-content .btn-secondary {
+    padding: 0.45rem 0.55rem;
+    font-size: 0.8rem;
+    border-radius: 0.25rem;
+  }
+
+  #donations-content .donation-bottom-notice {
+    padding: 0.6rem;
+    border-radius: 0.25rem;
+  }
+
+  #donations-content .donation-bottom-notice h4 {
+    font-size: 0.8rem;
+  }
+
+  #donations-content .donation-bottom-notice p {
+    font-size: 0.7rem;
+  }
+
+  #donations-content .donation-bottom-notice .notice-icon {
+    width: 26px;
+    height: 26px;
+    border-radius: 0.25rem;
+  }
+}
+
+
+/* ===========================
+   Disclaimer Container
+=========================== */
+#disclaimer {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+  border: 1px solid #fecaca;
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  margin-top: 1.5rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+#disclaimer:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(239, 68, 68, 0.15);
+}
+
+/* ===========================
+   Info Icon
+=========================== */
+#disclaimer-info {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#disclaimer-info i {
+  font-size: 1.75rem;
+  color: #dc2626;
+  background: #fee2e2;
+  border-radius: 50%;
+  padding: 0.6rem;
+  box-shadow: inset 0 2px 4px rgba(220, 38, 38, 0.15);
+  animation: pulseBounce 3s infinite;
+  transition: all 0.3s ease;
+}
+
+#disclaimer-info i:hover {
+  background: #dc2626;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* ===========================
+   Disclaimer Text
+=========================== */
+#disclaimer-text {
+  flex: 1;
+  line-height: 1.5;
+}
+
+#disclaimer-text p {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+#disclaimer-text span {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+/* ===========================
+   Animation Keyframes
+=========================== */
+@keyframes pulseBounce {
+  0%, 70%, 100% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.2);
+  }
+}
+
+/* ===========================
+   Responsive Design (always flex row)
+=========================== */
+@media (max-width: 768px) {
+  #disclaimer {
+    padding: 0.85rem 1rem;
+    gap: 0.65rem;
+    border-radius: 0.65rem;
+  }
+
+  #disclaimer-info i {
+    font-size: 1.5rem;
+    padding: 0.5rem;
+  }
+
+  #disclaimer-text p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #disclaimer {
+    padding: 0.7rem 0.85rem;
+    gap: 0.55rem;
+    border-radius: 0.6rem;
+  }
+
+  #disclaimer-info i {
+    font-size: 1.3rem;
+    padding: 0.45rem;
+  }
+
+  #disclaimer-text p {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 360px) {
+  #disclaimer {
+    padding: 0.6rem 0.7rem;
+    gap: 0.45rem;
+    border-radius: 0.55rem;
+  }
+
+  #disclaimer-info i {
+    font-size: 1.15rem;
+    padding: 0.35rem;
+  }
+
+  #disclaimer-text p {
+    font-size: 0.8rem;
+  }
+}
+
+
+
+/* ===========================
+   Copy Success Overlay
+=========================== */
+#copy-success-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: none; /* Hidden by default */
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.3s ease;
+}
+
+/* ===========================
+   Success Card (Red Variant)
+=========================== */
+#copy-success-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: 2rem;
+  max-width: 420px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  animation: scaleIn 0.35s ease forwards;
+  border: 1px solid #fee2e2;
+}
+
+#copy-success-card .success-icon {
+  font-size: 3rem;
+  color: #dc2626;
+  margin-bottom: 1rem;
+  background: #fee2e2;
+  border-radius: 50%;
+  padding: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#copy-success-card h2 {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+#copy-success-card p {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+  color: #374151;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+#copy-success-card button {
+  background: #dc2626;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  width: 100%;
+}
+
+#copy-success-card button:hover {
+  background: #b91c1c;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25);
+}
+
+/* ===========================
+   Animations
+=========================== */
+@keyframes scaleIn {
+  0% {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ===========================
+   Responsive Design
+=========================== */
+@media (max-width: 768px) {
+  #copy-success-card {
+    padding: 1.6rem;
+    border-radius: 0.85rem;
+    margin: 0 1rem; /* keep away from edges */
+  }
+  #copy-success-card h2 {
+    font-size: 1.25rem;
+  }
+  #copy-success-card p {
+    font-size: 0.9rem;
+  }
+  #copy-success-card button {
+    font-size: 0.9rem;
+    padding: 0.65rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #copy-success-card {
+    padding: 1.4rem;
+    border-radius: 0.75rem;
+    margin: 0 1.2rem;
+  }
+  #copy-success-card h2 {
+    font-size: 1.15rem;
+  }
+  #copy-success-card p {
+    font-size: 0.85rem;
+  }
+  #copy-success-card button {
+    font-size: 0.85rem;
+    padding: 0.6rem 0.9rem;
+  }
+}
+
+@media (max-width: 360px) {
+  #copy-success-card {
+    padding: 1.2rem;
+    border-radius: 0.65rem;
+    margin: 0 1rem;
+  }
+  #copy-success-card h2 {
+    font-size: 1rem;
+  }
+  #copy-success-card p {
+    font-size: 0.8rem;
+  }
+  #copy-success-card button {
+    font-size: 0.8rem;
+    padding: 0.55rem 0.85rem;
+  }
+}
+
+
+/* ===========================
+   Donation Success Overlay
+=========================== */
+#donation-success-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: none; /* Hidden by default */
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.3s ease;
+}
+
+/* ===========================
+   Success Card (Green Theme)
+=========================== */
+#donation-success-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: 2rem;
+  max-width: 420px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  animation: scaleIn 0.35s ease forwards;
+  border: 1px solid #dcfce7;
+}
+
+#donation-success-card .success-icon {
+  font-size: 3rem;
+  color: #16a34a;
+  margin-bottom: 1rem;
+  background: #dcfce7;
+  border-radius: 50%;
+  padding: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#donation-success-card h2 {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+#donation-success-card p {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+  color: #374151;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+#donation-success-card button {
+  background: #16a34a;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  width: 100%;
+}
+
+#donation-success-card button:hover {
+  background: #15803d;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25);
+}
+
+/* ===========================
+   Responsive Design
+=========================== */
+@media (max-width: 768px) {
+  #donation-success-card {
+    padding: 1.6rem;
+    border-radius: 0.85rem;
+    margin: 0 1rem;
+  }
+  #donation-success-card h2 {
+    font-size: 1.25rem;
+  }
+  #donation-success-card p {
+    font-size: 0.9rem;
+  }
+  #donation-success-card button {
+    font-size: 0.9rem;
+    padding: 0.65rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #donation-success-card {
+    padding: 1.4rem;
+    border-radius: 0.75rem;
+    margin: 0 1.2rem;
+  }
+  #donation-success-card h2 {
+    font-size: 1.15rem;
+  }
+  #donation-success-card p {
+    font-size: 0.85rem;
+  }
+  #donation-success-card button {
+    font-size: 0.85rem;
+    padding: 0.6rem 0.9rem;
+  }
+}
+
+@media (max-width: 360px) {
+  #donation-success-card {
+    padding: 1.2rem;
+    border-radius: 0.65rem;
+    margin: 0 1rem;
+  }
+  #donation-success-card h2 {
+    font-size: 1rem;
+  }
+  #donation-success-card p {
+    font-size: 0.8rem;
+  }
+  #donation-success-card button {
+    font-size: 0.8rem;
+    padding: 0.55rem 0.85rem;
+  }
+}
+
+
+
+/* =============================
+   Crypto Card Container
+   ============================= */
+.crypto-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f9fafb;
+  border-radius: 15px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.crypto-card:hover {
+  box-shadow: inset 0 4px 12px rgba(0, 0, 0, 0.08),
+              0 2px 8px rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+}
+
+/* =============================
+   Coin Info
+   ============================= */
+.coin-info {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #ffffff;
+  border: 1px solid #e6e8ec;
+  border-radius: 12px;
+  padding: 0.35rem 0.75rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+  margin-bottom: 1.25rem;
+}
+
+.coin-info:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.coin-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: contain;
+  flex-shrink: 0;
+  background: #f1f3f6;
+}
+
+.coin-text {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.coin-initials {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #091747;
+  letter-spacing: 0.3px;
+}
+
+.coin-type {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #555;
+  background: #f4f5f7;
+  border-radius: 8px;
+  padding: 0.15rem 0.5rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* =============================
+   Section Title
+   ============================= */
+.scan-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* =============================
+   QR Code Image
+   ============================= */
+.qr-code-img {
+  width: 12rem;
+  height: 12rem;
+  border-radius: 12px;
+  border: 4px solid #e5e7eb;
+  object-fit: contain;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* =============================
+   Responsive Design
+   ============================= */
+@media (max-width: 480px) {
+  .crypto-card {
+    padding: 1.25rem;
+    border-radius: 12px;
+  }
+
+  .coin-info {
+    padding: 0.3rem 0.6rem;
+    gap: 0.4rem;
+  }
+
+  .coin-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .coin-initials {
+    font-size: 0.85rem;
+  }
+
+  .coin-type {
+    font-size: 0.7rem;
+    padding: 0.1rem 0.4rem;
+  }
+
+  .scan-title {
+    font-size: 1rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .qr-code-img {
+    width: 10rem;
+    height: 10rem;
+    border-width: 3px;
+  }
+}
+
+@media (max-width: 360px) {
+  .crypto-card {
+    padding: 1rem;
+    border-radius: 10px;
+  }
+
+  .coin-info {
+    padding: 0.25rem 0.5rem;
+    gap: 0.3rem;
+  }
+
+  .coin-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .coin-initials {
+    font-size: 0.8rem;
+  }
+
+  .coin-type {
+    font-size: 0.65rem;
+    padding: 0.08rem 0.35rem;
+  }
+
+  .scan-title {
+    font-size: 0.9rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .qr-code-img {
+    width: 8.5rem;
+    height: 8.5rem;
+    border-width: 2px;
+  }
+}
+
+
+
+
+/* ===========================
+   Proof Upload — Modern Custom Style
+   =========================== */
+
+/* Container */
+.proof-form {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 0.75rem;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfbfc 100%);
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.04);
+  box-sizing: border-box;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.proof-form:hover { transform: translateY(-2px); }
+
+/* Form group layout */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Label */
+.proof-label {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+  padding: 0 0.25rem;
+}
+
+/* Dropzone */
+.upload-dropzone {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 110px;
+  padding: 0.9rem;
+  border-radius: 10px;
+  border: 2px dashed #e6e8ec;
+  background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
+  cursor: pointer;
+  transition: border-color .18s ease, box-shadow .18s ease, background .18s ease;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.upload-dropzone:focus-within,
+.upload-dropzone:hover {
+  border-color: #ef4444;
+  box-shadow: 0 6px 20px rgba(239, 68, 68, 0.06);
+  background: linear-gradient(180deg, #fff5f5 0%, #fffafa 100%);
+}
+
+/* Real file input (invisible but covers the dropzone so clicking works and keyboard accessible) */
+.proof-input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 5;
+}
+
+/* Visible content inside dropzone */
+.upload-content {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+  z-index: 1;
+  pointer-events: none; /* prevent conflicting clicks; input handles clicks */
+}
+
+/* Icon wrap */
+.upload-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #feecec; /* light red */
+  border: 1px solid #fcd6d6;
+  box-shadow: inset 0 2px 6px rgba(220, 38, 38, 0.04);
+}
+
+.upload-icon {
+  color: #dc2626; /* red */
+  font-size: 1.25rem;
+}
+
+/* Text area */
+.upload-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  text-align: left;
+}
+
+.upload-title {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-weight: 600;
+  color: #0f172a;
+  font-size: 0.98rem;
+}
+
+.upload-sub {
+  font-size: 0.825rem;
+  color: #6b7280;
+}
+
+.upload-browse {
+  appearance: none;
+  background: none;
+  border: none;
+  color: #ef4444;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  font-size: 0.825rem;
+}
+.upload-browse:focus { outline: none; text-decoration: underline; }
+
+/* Helper hint under the field */
+.proof-hint {
+  font-size: 0.78rem;
+  color: #6b7280;
+  margin: 0.125rem 0 0;
+  padding-left: 0.25rem;
+}
+
+/* Preview area (hidden by default) */
+.proof-preview {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 0.75rem;
+  gap: 0.5rem;
+  box-sizing: border-box;
+}
+
+.proof-preview-img {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid #e6e8ec;
+  box-shadow: 0 6px 20px rgba(2,6,23,0.04);
+  object-fit: contain;
+}
+
+/* Remove button on preview */
+.proof-remove-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(17,24,39,0.9);
+  color: #fff;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.12);
+}
+.proof-remove-btn i { font-size: 0.95rem; }
+
+/* Utility hidden class (keeps compatibility with earlier code) */
+.hidden { display: none !important; }
+
+/* ===========================
+   Responsive adjustments
+   =========================== */
+
+@media (max-width: 480px) {
+  .proof-form { padding: 0.6rem; border-radius: 10px; }
+  .upload-dropzone { min-height: 92px; padding: 0.65rem; border-radius: 8px; }
+  .upload-icon-wrap { width: 44px; height: 44px; border-radius: 10px; }
+  .upload-icon { font-size: 1.1rem; }
+  .upload-title { font-size: 0.92rem; }
+  .upload-sub, .upload-browse { font-size: 0.78rem; }
+  .proof-hint { font-size: 0.72rem; }
+  .proof-preview-img { max-width: 300px; }
+  .proof-remove-btn { width: 34px; height: 34px; top: 6px; right: 6px; border-radius: 7px; }
+}
+
+@media (max-width: 360px) {
+  .proof-form { padding: 0.5rem; border-radius: 9px; }
+  .upload-dropzone { min-height: 80px; padding: 0.5rem; border-radius: 8px; }
+  .upload-icon-wrap { width: 40px; height: 40px; }
+  .upload-icon { font-size: 1rem; }
+  .upload-title { font-size: 0.88rem; }
+  .upload-sub, .upload-browse { font-size: 0.72rem; }
+  .proof-hint { font-size: 0.68rem; }
+  .proof-preview-img { max-width: 260px; }
+  .proof-remove-btn { width: 32px; height: 32px; top: 6px; right: 6px; border-radius: 6px; }
+}
+
+/* Focus outline for keyboard users */
+.upload-dropzone:focus-within .upload-icon-wrap,
+.upload-dropzone:focus-within .upload-title {
+  box-shadow: 0 0 0 4px rgba(239,68,68,0.12);
+  outline: none;
+}
+
+
+
+/* Optional drag highlight */
+.upload-dropzone.drag-active {
+  border-color: #dc2626;
+  background: linear-gradient(180deg, #fff5f5 0%, #fffafa 100%);
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.08);
+}
+

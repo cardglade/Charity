@@ -1,0 +1,97 @@
+/* ==============================
+   Gallery Hero Section
+   ============================== */
+#gallery-hero {
+  background: linear-gradient(135deg, #7f1d1d, #b91c1c); /* Deep rich red gradient */
+  color: #fff;
+  text-align: center;
+  padding: 6rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative overlay circles */
+#gallery-hero::before {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 260px;
+  height: 260px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+#gallery-hero::after {
+  content: "";
+  position: absolute;
+  bottom: -80px;
+  left: -80px;
+  width: 320px;
+  height: 320px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+/* Content sits above decorative layers */
+.gallery-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* Title */
+.gallery-hero-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 3rem; /* ~48px */
+  font-weight: 800;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+/* Subtitle */
+.gallery-hero-subtitle {
+  font-size: 1.25rem; /* ~20px */
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* ==============================
+   Responsiveness
+   ============================== */
+
+/* Tablets */
+@media (max-width: 768px) {
+  #gallery-hero {
+    padding: 4rem 1rem;
+  }
+  .gallery-hero-title {
+    font-size: 2.25rem; /* ~36px */
+  }
+  .gallery-hero-subtitle {
+    font-size: 1.125rem; /* ~18px */
+    max-width: 90%;
+  }
+}
+
+/* Small devices (phones, <=480px) */
+@media (max-width: 480px) {
+  #gallery-hero {
+    padding: 3rem 1rem;
+  }
+  .gallery-hero-title {
+    font-size: 1.75rem; /* ~28px */
+  }
+  .gallery-hero-subtitle {
+    font-size: 1rem; /* ~16px */
+  }
+}

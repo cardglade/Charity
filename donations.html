@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic Meta -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donations - Nike Foundation</title>
+  <meta name="description" content="Support Nike Foundation by donating via cryptocurrency (Bitcoin or USDT). Every crypto donation funds our community empowerment, relief, and development projects.">
+  <meta name="keywords" content="crypto donation, bitcoin charity, USDT donation, blockchain philanthropy, donate crypto, Nike Foundation donations, nonprofit USA">
+  <meta name="author" content="Nike Foundation">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#091747">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://nike-foundation.netlify.app/donations.html">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Favicons -->
+    <link rel="icon" href="https://placehold.co/32x32/E10000/fff?text=NIKE" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://placehold.co/180x180/E10000/fff?text=NIKE">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://placehold.co/32x32/E10000/fff?text=NIKE">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://placehold.co/16x16/E10000/fff?text=NIKE">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nike-foundation.netlify.app/donations.html">
+  <meta property="og:title" content="Donations - Nike Foundation">
+  <meta property="og:description" content="Make an impact by donating to Nike Foundation via Bitcoin or USDT. Your crypto donation directly supports relief and development projects.">
+  <meta property="og:image" content="https://nike-foundation.netlify.app/images/og-donations.jpg">
+  <meta property="og:site_name" content="Nike Foundation">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://nike-foundation.netlify.app/donations.html">
+  <meta name="twitter:title" content="Donations - Nike Foundation">
+  <meta name="twitter:description" content="Donate crypto securely (BTC, USDT) to support Nike Foundation’s mission. Every contribution powers real community change.">
+  <meta name="twitter:image" content="https://nike-foundation.netlify.app/images/twitter-donations.jpg">
+
+  <!-- JSON-LD Schema (Organization + WebPage + BreadcrumbList + FAQ) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://nike-foundation.netlify.app/#organization",
+        "name": "Nike Foundation",
+        "url": "https://nike-foundation.netlify.app/",
+        "logo": "https://nike-foundation.netlify.app/images/logo.png"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://nike-foundation.netlify.app/donations.html#webpage",
+        "url": "https://nike-foundation.netlify.app/donations.html",
+        "name": "Donations - Nike Foundation",
+        "isPartOf": {
+          "@id": "https://nike-foundation.netlify.app/#website"
+        },
+        "about": {
+          "@id": "https://nike-foundation.netlify.app/#organization"
+        },
+        "description": "Support Nike Foundation by donating cryptocurrency like Bitcoin or USDT. Your gift funds critical relief and empowerment projects."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://nike-foundation.netlify.app/donations.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://nike-foundation.netlify.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Donations",
+            "item": "https://nike-foundation.netlify.app/donations.html"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://nike-foundation.netlify.app/donations.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What cryptocurrencies does Nike Foundation accept?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We currently accept Bitcoin (BTC) and Tether (USDT) as secure donation methods."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I donate Bitcoin or USDT?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Simply send your chosen crypto to our official wallet address listed on this page. After your transaction, please provide the transaction ID for confirmation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are crypto donations secure?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, all donations are made directly via blockchain transactions, ensuring full security and transparency."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I see my donation on the Donor Wall?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, once your crypto transaction is confirmed, you can choose to display your name or remain anonymous on our donor recognition wall."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Styles & Fonts -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Urgent Alert Bar -->
+<div class="urgent-alert">
+    <p id="alert-message" class="text-sm md:text-base font-semibold uppercase tracking-wide"></p>
+    <a id="alert-link" href="#" class="bg-white text-red-700 font-bold py-2 px-4 rounded-full text-xs md:text-sm hover:bg-gray-100 transition duration-300">
+        Donate Now
+    </a>
+</div>
+
+    <!-- Header -->
+    <header>
+        <div class="flex items-center">
+            <img src="https://placehold.co/50x50/E10000/fff?text=NIKE" alt="Nike Foundation Logo" class="h-10 w-10 mr-3 rounded-full">
+            <h1 class="text-2xl font-bold" style="font-family: 'Inter', sans-serif;">Nike Foundation</h1>
+        </div>
+
+        <!-- Desktop Navigation -->
+<nav id="desktop-nav" class="md:flex space-x-6 items-center">
+    <a href="index.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Home</a>
+    <a href="about-us.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">About Us</a>
+    <a href="causes.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Our Causes</a>
+    <a href="gallery.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Gallery</a>
+    <a href="donations.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Donate</a>
+    <!-- <a href="adopt-pets.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Adopt & Love</a> -->
+</nav>
+
+<!-- Mobile Hamburger Menu -->
+<div class="md:hidden hamburger" id="hamburger-menu">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+</div>
+
+<!-- Mobile Navigation Overlay -->
+<nav class="mobile-menu" id="mobile-menu-overlay">
+    <a href="index.html" class="mobile-link">Home</a>
+    <a href="about-us.html" class="mobile-link">About Us</a>
+    <a href="causes.html" class="mobile-link">Our Causes</a>
+    <a href="gallery.html" class="mobile-link">Gallery</a>
+    <a href="donations.html" class="mobile-link">Donate</a>
+    <!-- <a href="adopt-pets.html" class="mobile-link">Adopt & Love</a> -->
+</nav>
+    </header>
+
+    <main>
+     <!-- Donations Hero Section -->
+<section id="gallery-hero" class="gallery-hero">
+  <div class="gallery-hero-content">
+    <h2 class="gallery-hero-title">Your Help Matters Now</h2>
+    <p class="gallery-hero-subtitle">
+      Your support is vital. Every donation, big or small, helps us make a difference in the world.
+    </p>
+  </div>
+</section>
+  
+
+        
+<!-- Main Donation Content - Multi-Step Form -->
+<section id="donations-content">
+  <div class="donation-container">
+    <!-- Left Section (Message) -->
+    <div class="donation-message">
+      <h2 class="donation-header">Your Gift Can Change a Life</h2>
+      <p class="donation-text">
+          Every day, children, families, and communities face challenges they cannot overcome alone. 
+          With your support, we can provide food, medicine, education, and hope where it’s needed most. 
+          Your donation is more than charity — it is a lifeline, a chance for someone to survive, grow, 
+          and dream of a brighter tomorrow. Together, we can turn compassion into action and save lives today.
+      </p>
+    </div>
+
+    <!-- Right Section (Form Steps) -->
+    <div class="donation-forms">
+        <!-- Step Tracker -->
+        <div class="donation-steps">
+        <div class="step active">
+            <span>1</span>
+            <p>Details</p>
+        </div>
+        <div class="line"></div>
+        <div class="step">
+            <span>2</span>
+            <p>Crypto</p>
+        </div>
+        <div class="line"></div>
+        <div class="step">
+            <span>3</span>
+            <p>Confirm</p>
+        </div>
+        </div>
+
+        <!-- Step Tracker Description -->
+        <div class="donation-steps-text">
+        <h4>Make a Difference in Three Simple Steps</h4>
+        <p>Our donation process is simple, secure, and transparent.</p>
+        </div>
+
+
+      <!-- Step 1: Donor & Amount Details -->
+      <form id="donation-form-step-1" class="space-y-6">
+        <!-- Pre-filled Amount Buttons -->
+<div class="form-group">
+  <div class="donation-amounts">
+    <button type="button" class="btn-amount-select" data-amount="100">$100</button>
+    <button type="button" class="btn-amount-select" data-amount="250">$250</button>
+    <button type="button" class="btn-amount-select" data-amount="500">$500</button>
+    <button type="button" class="btn-amount-select" data-amount="750">$750</button>
+    <button type="button" class="btn-amount-select" data-amount="1000">$1,000</button>
+    <button type="button" class="btn-amount-select" data-amount="2500">$2,500</button>
+    <button type="button" class="btn-amount-select" data-amount="5000">$5,000</button>
+    <button type="button" class="btn-amount-select" data-amount="7500">$7,500</button>
+    <button type="button" class="btn-amount-select" data-amount="9000">$9,000</button>
+    <button type="button" class="btn-amount-select" data-amount="10000">$10,000</button>
+  </div>
+</div>
+
+        <!-- Manual Amount Input -->
+        <div class="form-group relative">
+          <i class="fas fa-dollar-sign input-icon"></i>
+          <input
+            type="number"
+            id="donation-amount"
+            name="donationAmount"
+            class="w-full px-10 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"
+            placeholder="e.g., 2500"
+          />
+        </div>
+
+        <!-- Donor Type Dropdown -->
+        <div class="form-group">
+          <label for="donor-type" class="block text-lg font-medium text-gray-700 mb-2">Donating As</label>
+          <select
+            id="donor-type"
+            name="donorType"
+            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"
+          >
+            <option value="anonymous">Anonymous</option>
+            <option value="individual">Individual</option>
+            <option value="organization">Organization</option>
+          </select>
+        </div>
+
+        <!-- Donor Details -->
+        <div id="donor-details-section"></div>
+
+        <!-- Location Dropdowns -->
+         <div id="location-dropdowns">
+        <div class="form-group">
+          <div>
+            <label for="donor-country" class="block text-lg font-medium text-gray-700 mb-2">Country</label>
+            <select id="donor-country" name="donorCountry">
+              <option value="">Select Country</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+        <div>
+            <label for="donor-state" class="block text-lg font-medium text-gray-700 mb-2">State/Province</label>
+            <select id="donor-state" name="donorState" disabled>
+              <option value="">Select State</option>
+            </select>
+          </div>
+          </div>
+          
+         </div>
+
+        <!-- Next Button -->
+        <button type="submit" class="btn-primary w-full text-lg mt-6" style="width: 100%;">Continue</button>
+      </form>
+
+      <!-- Step 2: Select Crypto -->
+      <div id="donation-form-step-2" class="space-y-6 hidden">
+        <div class="form-group">
+          <label for="crypto-select" class="block text-lg font-medium text-gray-700 mb-2">Cryptocurrency</label>
+          <select id="crypto-select" name="crypto">
+            <option value="">Select a crypto...</option>
+          </select>
+        </div>
+
+        <div class="btn-group">
+          <button
+            type="button"
+            id="back-step-1"
+            class="btn-secondary flex-grow !bg-gray-300 hover:!bg-gray-400"
+          >
+            <i class="fas fa-arrow-left mr-2"></i> Back
+          </button>
+          <button type="button" id="next-step-3" class="btn-primary flex-grow" disabled>Continue</button>
+        </div>
+      </div>
+
+      <!-- ===========================
+     Copy Success Overlay
+=========================== -->
+<div id="copy-success-overlay">
+  <div id="copy-success-card">
+    <div class="success-icon">
+      <i class="fas fa-check-circle"></i>
+    </div>
+    <h2>Address Copied Successfully</h2>
+    <p>
+      Open your crypto wallet application, paste the copied address,  
+      and complete your donation securely.
+    </p>
+    <button id="close-overlay-btn">Got It</button>
+  </div>
+</div>
+
+
+      <!-- Step 3: Crypto Address & Proof -->
+      <div id="donation-form-step-3" class="space-y-6 hidden">
+        <!-- Wallet Address -->
+         <!-- Disclaimer Section -->
+          <div id="disclaimer">
+            <div id="disclaimer-info">
+              <i class="fa-solid fa-circle-info"></i>
+            </div>
+            <div id="disclaimer-text">
+              <p class="text-xl font-bold text-gray-900 mb-2">
+                Only send <span id="crypto-name-display"></span> 
+                <span>(<span id="crypto-type-display"></span>)</span> assets to this address. 
+                Other assets will be <strong>lost forever</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="spacer"></div>
+
+<!-- Crypto Card Container -->
+<div id="cryptoCard" class="crypto-card">
+  <!-- Coin Info Component -->
+  <div class="coin-info" id="coinInfo">
+    <img id="coinIcon" src="" alt="Coin Icon" class="coin-icon" />
+    <div class="coin-text">
+      <span class="coin-initials" id="coinInitials">BTC</span>
+      <span class="coin-type" id="coinType">Coin</span>
+    </div>
+  </div>
+
+  <!-- Section Title -->
+  <h3 class="scan-title">Scan to Pay</h3>
+
+  <!-- QR Code -->
+  <img
+    id="qr-code-img"
+    src=""
+    alt="QR Code"
+    class="qr-code-img"
+  />
+</div>
+
+        <div class="spacer"></div>
+        <div class="wallet-address">
+  <div class="address-text" id="wallet-address-display"></div>
+  <div class="copy-container">
+    <button
+      class="copy-btn"
+      data-target="wallet-address-display"
+      title="Copy to clipboard"
+    >
+      <i class="fa-regular fa-clipboard"></i>
+    </button>
+    <div class="copy-hint">Click to copy</div>
+  </div>
+</div>
+<div class="spacer"></div>
+
+        <!-- Proof Upload (custom, accessible, and JS-friendly) -->
+<form id="proof-form" class="proof-form" novalidate>
+  <div class="form-group">
+    <label for="proof-upload" class="proof-label">Upload Donation Receipt</label>
+
+    <div id="proof-dropzone" class="upload-dropzone" role="button" aria-describedby="proof-hint">
+      <!-- real file input must keep its id for JS; visually hidden but covers the dropzone for clicks -->
+      <input
+        type="file"
+        id="proof-upload"
+        name="proof"
+        accept="image/*,application/pdf"
+        class="proof-input"
+        required
+        aria-label="Upload proof of donation"
+      />
+
+      <!-- visible custom UI -->
+      <div class="upload-content" aria-hidden="true">
+        <div class="upload-icon-wrap">
+          <i class="fa-solid fa-file-arrow-up upload-icon" aria-hidden="true"></i>
+        </div>
+
+        <div class="upload-text">
+          <span class="upload-title">Upload Receipt Here</span>
+          <span class="upload-sub">or <button type="button" class="upload-browse">browse files</button></span>
+        </div>
+      </div>
+    </div>
+
+    <p id="proof-hint" class="proof-hint">Accepts PNG, JPG images or PDF,<br>Max 10MB recommended.</p>
+
+    <!-- Preview (hidden by default; JS will show it) -->
+    <div id="proof-preview-container" class="proof-preview hidden" aria-live="polite">
+      <img id="proof-preview-img" class="proof-preview-img" src="#" alt="Proof preview" />
+      <button type="button" id="proof-remove-btn" class="proof-remove-btn" title="Remove uploaded proof">
+        <i class="fa-solid fa-times"></i>
+      </button>
+    </div>
+  </div>
+
+          <div class="btn-group">
+            <button
+              type="button"
+              id="back-step-2"
+              class="btn-secondary flex-grow !bg-gray-300 hover:!bg-gray-400"
+            >
+              <i class="fas fa-arrow-left mr-2"></i> Back
+            </button>
+            <button id="confirm-donation-btn" type="submit" class="btn-primary flex-grow text-lg">Confirm</button>
+          </div>
+        </form>
+
+      </div>
+
+      <!-- Donation Success Overlay -->
+<div id="donation-success-overlay">
+  <div id="donation-success-card">
+    <div class="success-icon">
+      <i class="fas fa-check-circle"></i>
+    </div>
+    <h2>Donation Received</h2>
+    <p>
+      Thank you for your generous contribution!  
+      Your donation is being verified, and we’ll notify you once it’s confirmed.
+    </p>
+    <button id="donation-success-close">Got it</button>
+  </div>
+</div>
+
+        
+      <!-- Bottom Notice -->
+<div class="donation-bottom-notice">
+  <div class="donation-notice-inner">
+    <img src="https://img.icons8.com/?size=80&id=a7m54tEtH6YD&format=png" alt="Blockchain" class="notice-icon" />
+    <div class="notice-text">
+      <h4>Important Notice</h4>
+      <p>
+        Crypto transactions are <strong>secured by the blockchain</strong>, 
+        <strong>irreversible</strong>, and <strong>not insured</strong>.  
+        Send only the specified coin and network — mistakes may result in 
+        permanent loss.
+      </p>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     Crypto Accepted Section
+============================= -->
+<section id="crypto-accepted-section">
+  <div class="crypto-container">
+    <h2 class="crypto-title">We Accept Crypto Donations</h2>
+    <p class="crypto-subtitle">
+      Support our mission by donating with your preferred cryptocurrency. 
+      Safe, secure, and borderless giving.
+    </p>
+
+    <!-- Crypto Logos -->
+    <div class="crypto-logos-wrapper">
+      <div class="crypto-logos">
+        <div class="crypto-logo">
+          <img src="Images/bitcoin.png" alt="Bitcoin">
+          <span>Bitcoin (BTC)</span>
+        </div>
+        <div class="crypto-logo">
+          <img src="Images/tether.png" alt="Tether">
+          <span>Tether (USDT)</span>
+        </div>
+        <div class="crypto-logo">
+          <img src="Images/ethereum.png" alt="Ethereum">
+          <span>Ethereum (ETH)</span>
+        </div>
+        <div class="crypto-logo">
+          <img src="Images/usd-coin.png" alt="USD Coin">
+          <span>USD Coin (USDC)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Donor Wall Component -->
+<section id="donor-wall" class="fade-in">
+  <div class="donor-container">
+    <!-- Header -->
+    <div class="donor-header">
+      <h3>Our Generous Donors</h3>
+      <p>A special thank you to our recent donors for their incredible support.</p>
+    </div>
+
+    <!-- Donor Table -->
+    <div class="table-wrapper">
+      <table class="donor-table">
+        <thead>
+          <tr>
+            <th>Donor</th>
+            <th>Amount</th>
+            <th>Cause</th>
+            <th>Location</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody id="donor-table-body">
+          <!-- Rows injected by donor-wall.js -->
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- Spending Transparency Section -->
+<section id="funds-usage" class="fade-in mt-16 nf-funds-wrapper">
+  <div class="nf-funds-inner">
+    <h3 class="nf-funds-title">How We Are Using Your Donations</h3>
+    <p class="nf-funds-subtitle">
+      We believe in full transparency. Here’s a breakdown of how donations have been spent.
+    </p>
+
+    <div class="nf-funds-table-wrap">
+      <table class="nf-funds-table">
+        <thead>
+          <tr>
+            <th scope="col">Date</th>
+            <th scope="col">Amount</th>
+            <th scope="col">Location</th>
+            <th scope="col">Expense</th>
+            <th scope="col">Cause</th>
+          </tr>
+        </thead>
+        <tbody id="funds-usage-body">
+          <!-- Usage rows will be dynamically populated here by JavaScript -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+    </main>
+
+<!-- ============================
+     Footer
+============================= -->
+<footer>
+  <div>
+    <!-- Left Section: Logo + Mission -->
+    <div class="footer-left">
+      <div class="footer-logo">
+        <img src="https://placehold.co/50x50/E10000/fff?text=NIKE" 
+             alt="Nike Foundation Logo">
+        <h3>Nike Foundation</h3>
+      </div>
+      <p>
+        Empowering communities, nurturing lives, transforming futures through sustainable impact.
+      </p>
+    </div>
+
+    <!-- Right Section: Socials + Navigation -->
+    <div class="footer-right">
+      <!-- Social Media -->
+<div class="footer-socials">
+  <a href="https://x.com/TheNikeFdn" aria-label="Twitter" target="_blank" rel="noopener">
+    <i class="fab fa-x-twitter"></i>
+  </a>
+  <a href="#" aria-label="YouTube" target="_blank" rel="noopener">
+    <i class="fab fa-youtube"></i>
+  </a>
+  <a href="https://t.me/+rWQXJfFnZPllYjg8" aria-label="Telegram" target="_blank" rel="noopener">
+    <i class="fab fa-telegram-plane"></i>
+  </a>
+  <a href="https://www.tiktok.com/@thenikefoundation" aria-label="TikTok" target="_blank" rel="noopener">
+    <i class="fab fa-tiktok"></i>
+  </a>
+</div>
+
+
+      <!-- Navigation -->
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="causes.html">Our Causes</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="donations.html">Donate</a>
+      </nav>
+
+      <!-- Copyright -->
+      <p>&copy; 2025 Nike Foundation. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <strong>We use cookies to improve your experience. By continuing to visit this site, you agree to our use of cookies.</strong>
+        <button id="accept-cookies">Accept</button>
+    </div>
+
+    <script src="script.js"></script>
+    <script type="text/javascript" src="donors.js"></script>
+    <script type="text/javascript" src="funds-usage.js"></script>
+    <!-- JS Script -->
+    <script src="urgent-alert.js"></script>
+    <!-- Track site views -->
+    <script src="track-view.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,241 @@
+/* --- Team Section --- */
+#our-team {
+  padding: 5rem 1.5rem;
+  background: #f9fafb; /* light neutral background */
+  position: relative;
+  overflow: hidden;
+}
+
+#our-team::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 180px;
+  height: 180px;
+  background: rgba(79, 70, 229, 0.05); /* purple circle */
+  border-radius: 50%;
+  z-index: 0;
+}
+
+#our-team::after {
+  content: "";
+  position: absolute;
+  bottom: -60px;
+  left: -60px;
+  width: 220px;
+  height: 220px;
+  background: rgba(14, 165, 233, 0.04); /* teal circle */
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.team-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  color: #1e293b;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* Team Card with unique color */
+.team-card {
+  background: #0f172a; /* dark navy-blue card */
+  border-radius: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  color: #f0f9ff; /* light text for dark background */
+}
+
+.team-card::before {
+  content: "";
+  position: absolute;
+  top: -25px;
+  right: -25px;
+  width: 100px;
+  height: 100px;
+  background: rgba(79, 70, 229, 0.1); /* lighter purple */
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.team-card::after {
+  content: "";
+  position: absolute;
+  bottom: -30px;
+  left: -30px;
+  width: 120px;
+  height: 120px;
+  background: rgba(14, 165, 233, 0.08); /* lighter teal */
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+
+.team-card img {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  margin-bottom: 1rem;
+  object-fit: cover;
+  border: 3px solid rgba(255,255,255,0.2);
+  position: relative;
+  z-index: 1;
+}
+
+.team-card h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #f0f9ff; /* light heading */
+  position: relative;
+  z-index: 1;
+}
+
+.team-card .role {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #38bdf8; /* teal accent for role */
+  position: relative;
+  z-index: 1;
+}
+
+.team-card p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: rgba(240, 249, 255, 0.9); /* light paragraph */
+  position: relative;
+  z-index: 1;
+}
+
+/* --- Responsive Scaling --- */
+@media (max-width: 768px) {
+  #our-team {
+    padding: 3.5rem 1rem;
+  }
+
+  .team-title {
+    font-size: 1.6rem;
+    margin-bottom: 2.2rem;
+  }
+
+  .team-grid {
+    gap: 1.5rem;
+  }
+
+  .team-card {
+    padding: 1.2rem;
+  }
+
+  .team-card img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .team-card h4 {
+    font-size: 1rem;
+  }
+
+  .team-card .role {
+    font-size: 0.85rem;
+  }
+
+  .team-card p {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #our-team {
+    padding: 3rem 0.8rem;
+  }
+
+  .team-title {
+    font-size: 1.4rem;
+    margin-bottom: 2rem;
+  }
+
+  .team-grid {
+    gap: 1.2rem;
+  }
+
+  .team-card {
+    padding: 1rem;
+  }
+
+  .team-card img {
+    width: 85px;
+    height: 85px;
+  }
+
+  .team-card h4 {
+    font-size: 0.95rem;
+  }
+
+  .team-card .role {
+    font-size: 0.8rem;
+  }
+
+  .team-card p {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 360px) {
+  #our-team {
+    padding: 2.5rem 0.6rem;
+  }
+
+  .team-title {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .team-grid {
+    gap: 1rem;
+  }
+
+  .team-card {
+    padding: 0.9rem;
+    border-radius: 0.75rem;
+  }
+
+  .team-card img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .team-card h4 {
+    font-size: 0.85rem;
+  }
+
+  .team-card .role {
+    font-size: 0.75rem;
+  }
+
+  .team-card p {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+}

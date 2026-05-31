@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic Meta -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Causes - Nike Foundation</title>
+  <meta name="description" content="Explore the core causes supported by Nike Foundation: homelessness, education, animal welfare, environmental protection, and disaster relief.">
+  <meta name="keywords" content="Nike Foundation causes, charity, nonprofit USA, homelessness, education, animal welfare, environmental protection, tsunami relief, support causes">
+  <meta name="author" content="Nike Foundation">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#091747">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://nike-foundation.netlify.app/causes.html">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Favicons -->
+    <link rel="icon" href="https://placehold.co/32x32/E10000/fff?text=NIKE" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://placehold.co/180x180/E10000/fff?text=NIKE">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://placehold.co/32x32/E10000/fff?text=NIKE">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://placehold.co/16x16/E10000/fff?text=NIKE">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nike-foundation.netlify.app/causes.html">
+  <meta property="og:title" content="Our Causes - Nike Foundation">
+  <meta property="og:description" content="Discover the causes Nike Foundation champions: from homelessness relief to education, animal welfare, and environmental protection.">
+  <meta property="og:image" content="https://nike-foundation.netlify.app/images/og-causes.jpg">
+  <meta property="og:site_name" content="Nike Foundation">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://nike-foundation.netlify.app/causes.html">
+  <meta name="twitter:title" content="Our Causes - Nike Foundation">
+  <meta name="twitter:description" content="Explore Nike Foundation’s initiatives: homelessness, education, animal welfare, environment, and disaster relief.">
+  <meta name="twitter:image" content="https://nike-foundation.netlify.app/images/twitter-causes.jpg">
+
+  <!-- JSON-LD Schema (Organization + WebPage + BreadcrumbList + ItemList + FAQ) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://nike-foundation.netlify.app/#organization",
+        "name": "Nike Foundation",
+        "url": "https://nike-foundation.netlify.app/",
+        "logo": "https://nike-foundation.netlify.app/images/logo.png"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://nike-foundation.netlify.app/causes.html#webpage",
+        "url": "https://nike-foundation.netlify.app/causes.html",
+        "name": "Our Causes - Nike Foundation",
+        "isPartOf": {
+          "@id": "https://nike-foundation.netlify.app/#website"
+        },
+        "about": {
+          "@id": "https://nike-foundation.netlify.app/#organization"
+        },
+        "description": "Explore the causes Nike Foundation supports: homelessness, education, animal welfare, environment, and relief efforts."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://nike-foundation.netlify.app/causes.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://nike-foundation.netlify.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Our Causes",
+            "item": "https://nike-foundation.netlify.app/causes.html"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://nike-foundation.netlify.app/causes.html#itemlist",
+        "name": "Causes Supported by Nike Foundation",
+        "numberOfItems": 5,
+        "itemListElement": [
+          { "@type": "Thing", "name": "Homelessness Relief" },
+          { "@type": "Thing", "name": "Education Support" },
+          { "@type": "Thing", "name": "Animal Welfare" },
+          { "@type": "Thing", "name": "Environmental Protection" },
+          { "@type": "Thing", "name": "Disaster & Tsunami Relief" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://nike-foundation.netlify.app/causes.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What causes does Nike Foundation support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We focus on homelessness relief, education, animal welfare, environmental protection, and disaster response such as tsunami relief."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I support a specific cause?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can choose a cause that resonates with you and donate directly through our donation page using cryptocurrency (Bitcoin or USDT)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does my donation go?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your donation goes directly into funding programs under your chosen cause, ensuring transparency and maximum impact."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Styles & Fonts -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Urgent Alert Bar -->
+<div class="urgent-alert">
+    <p id="alert-message" class="text-sm md:text-base font-semibold uppercase tracking-wide"></p>
+    <a id="alert-link" href="#" class="bg-white text-red-700 font-bold py-2 px-4 rounded-full text-xs md:text-sm hover:bg-gray-100 transition duration-300">
+        Donate Now
+    </a>
+</div>
+
+    <!-- Header -->
+    <header>
+        <div class="flex items-center">
+            <img src="https://placehold.co/50x50/E10000/fff?text=NIKE" alt="Nike Foundation Logo" class="h-10 w-10 mr-3 rounded-full">
+            <h1 class="text-2xl font-bold" style="font-family: 'Inter', sans-serif;">Nike Foundation</h1>
+        </div>
+
+        <!-- Desktop Navigation -->
+<nav id="desktop-nav" class="md:flex space-x-6 items-center">
+    <a href="index.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Home</a>
+    <a href="about-us.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">About Us</a>
+    <a href="causes.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Our Causes</a>
+    <a href="gallery.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Gallery</a>
+    <a href="donations.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Donate</a>
+    <!-- <a href="adopt-pets.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Adopt & Love</a> -->
+</nav>
+
+<!-- Mobile Hamburger Menu -->
+<div class="md:hidden hamburger" id="hamburger-menu">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+</div>
+
+<!-- Mobile Navigation Overlay -->
+<nav class="mobile-menu" id="mobile-menu-overlay">
+    <a href="index.html" class="mobile-link">Home</a>
+    <a href="about-us.html" class="mobile-link">About Us</a>
+    <a href="causes.html" class="mobile-link">Our Causes</a>
+    <a href="gallery.html" class="mobile-link">Gallery</a>
+    <a href="donations.html" class="mobile-link">Donate</a>
+    <!-- <a href="adopt-pets.html" class="mobile-link">Adopt & Love</a> -->
+</nav>
+    </header>
+
+    <main>
+     <!-- Causes Hero Section -->
+<section id="gallery-hero" class="gallery-hero">
+  <div class="gallery-hero-content">
+    <h2 class="gallery-hero-title">Causes that Matter</h2>
+    <p class="gallery-hero-subtitle">
+      We are focused on key areas where we can create the most significant and lasting impact. 
+      Join us in our mission.
+    </p>
+  </div>
+</section>
+  
+
+<!-- Main Causes Grid (Premium Aid Tracker Style) -->
+<section id="premium-aid-tracker">
+  <div class="premium-container">
+    <div class="premium-causes-grid">
+      
+      <!-- Cause 1 -->
+      <div class="premium-cause-card">
+        <img src="https://i.pinimg.com/1200x/4d/ff/ad/4dffad7c31ccee8e5678977f7e95af4c.jpg" alt="Homelessness Support">
+        <h4>Homeless Support</h4>
+        <p>Your donation provides vital shelter, meals, and resources to individuals and families struggling with homelessness. Every gift helps restore hope and creates a path toward stability and a brighter future.</p>
+        <div class="premium-progress-wrap">
+          <div class="premium-progress-amount">
+            <span class="earned">$42M</span>
+            <span class="goal">$100M</span>
+          </div>
+          <div class="premium-progress-bar">
+            <div class="premium-progress-fill" data-width="42%"></div>
+          </div>
+        </div>
+        <a href="donations.html?cause=Homeless Support" class="premium-btn-support">Empower the Change</a>
+      </div>
+
+      <!-- Cause 2 -->
+      <div class="premium-cause-card">
+        <img src="https://i.pinimg.com/736x/3f/d4/b8/3fd4b8ec5af92be0ae4e370ec1a18c7c.jpg" alt="Education & Empowerment">
+        <h4>School Support</h4>
+        <p>Your support empowers students with scholarships, after-school programs, and mentorship initiatives, giving them the opportunity to thrive academically and build a brighter future. Every contribution makes a meaningful difference.</p>
+        <div class="premium-progress-wrap">
+          <div class="premium-progress-amount">
+            <span class="earned">$75M</span>
+            <span class="goal">$150M</span>
+          </div>
+          <div class="premium-progress-bar">
+            <div class="premium-progress-fill" data-width="50%"></div>
+          </div>
+        </div>
+        <a href="donations.html?cause=Education & Empowerment" class="premium-btn-support">Empower the Change</a>
+      </div>
+
+      <!-- Cause 3 -->
+      <div class="premium-cause-card">
+        <img src="https://i.pinimg.com/1200x/9b/b6/25/9bb6256e7d67db98a567515e2b536c18.jpg" alt="Animal Welfare Initiatives">
+        <h4>Animal Care</h4>
+        <p>Join us in protecting animals through shelters, rescues, and anti-cruelty campaigns, ensuring they are safe, healthy, and cared for. Every donation helps save lives and make the world kinder for animals.</p>
+        <div class="premium-progress-wrap">
+          <div class="premium-progress-amount">
+            <span class="earned">$30M</span>
+            <span class="goal">$120M</span>
+          </div>
+          <div class="premium-progress-bar">
+            <div class="premium-progress-fill" data-width="25%"></div>
+          </div>
+        </div>
+        <a href="donations.html?cause=Animal Welfare Initiatives" class="premium-btn-support">Empower the Change</a>
+      </div>
+
+      <!-- Cause 4 -->
+      <div class="premium-cause-card">
+        <img src="https://i.pinimg.com/736x/01/21/f9/0121f99d7f9565b0f21cacc061fd064d.jpg" alt="Environmental Protection">
+        <h4>Green Earth</h4>
+        <p>Your contribution supports reforestation, clean-ups, and sustainable environmental projects, helping preserve the planet for future generations. Every donation makes a real impact in creating a greener and healthier world.</p>
+        <div class="premium-progress-wrap">
+          <div class="premium-progress-amount">
+            <span class="earned">$980M</span>
+            <span class="goal">$2B</span>
+          </div>
+          <div class="premium-progress-bar">
+            <div class="premium-progress-fill" data-width="49%"></div>
+          </div>
+        </div>
+        <a href="donations.html?cause=Environmental Protection" class="premium-btn-support">Empower the Change</a>
+      </div>
+
+      <!-- Cause 5 -->
+      <div class="premium-cause-card">
+        <img src="https://i.pinimg.com/1200x/76/e5/3b/76e53b627f749b26a821a9cf5eafed9b.jpg" alt="Healthcare Access">
+        <h4>Healthy Lives</h4>
+        <p>Your donation funds mobile clinics, vaccination drives, and health education programs, providing essential medical care to communities in need. Every contribution saves lives and promotes healthier futures for all individuals.</p>
+        <div class="premium-progress-wrap">
+          <div class="premium-progress-amount">
+            <span class="earned">$650M</span>
+            <span class="goal">$1.4B</span>
+          </div>
+          <div class="premium-progress-bar">
+            <div class="premium-progress-fill" data-width="46%"></div>
+          </div>
+        </div>
+        <a href="donations.html?cause=Healthcare Access" class="premium-btn-support">Empower the Change</a>
+      </div>
+
+      <!-- Cause 6 (Urgent Highlight) -->
+      <div class="premium-cause-card">
+        <img src="https://i.pinimg.com/736x/0b/ba/a0/0bbaa062fbcd24859d444bb61388802e.jpg" alt="Tsunami Relief Efforts">
+        <h4>Tsunami Aid</h4>
+        <p>Help families affected by the tsunami by providing urgent shelter, clean water, and medical supplies. Every donation delivers immediate relief and restores hope to communities in desperate need of assistance.</p>
+        <div class="premium-progress-wrap">
+          <div class="premium-progress-amount">
+            <span class="earned">$1.8B</span>
+            <span class="goal">$2.5B</span>
+          </div>
+          <div class="premium-progress-bar">
+            <div class="premium-progress-fill" data-width="72%"></div>
+          </div>
+        </div>
+        <a href="donations.html?cause=Tsunami Relief" class="premium-btn-support premium-btn-urgent">Champion the Mission</a>
+      </div>
+
+      <!-- Cause 7 -->
+      <div class="premium-cause-card">
+        <img src="https://i.pinimg.com/1200x/44/8d/2c/448d2c1d20ef48713d785d21e3dd1d65.jpg" alt="Clean Water Initiatives">
+        <h4>Clean Water</h4>
+        <p>Support communities in need by funding wells, water filtration, and sanitation programs, ensuring safe drinking water reaches everyone. Every contribution helps prevent disease and promotes healthier lives worldwide.</p>
+        <div class="premium-progress-wrap">
+          <div class="premium-progress-amount">
+            <span class="earned">$520M</span>
+            <span class="goal">$1.1B</span>
+          </div>
+          <div class="premium-progress-bar">
+            <div class="premium-progress-fill" data-width="47%"></div>
+          </div>
+        </div>
+        <a href="donations.html?cause=Clean Water" class="premium-btn-support">Empower the Change</a>
+      </div>
+
+      <!-- Cause 8 -->
+      <div class="premium-cause-card">
+        <img src="https://i.pinimg.com/1200x/2d/6e/9c/2d6e9cd421f7c06f818469e461516c52.jpg" alt="Child Protection Programs">
+        <h4>Child Welfare</h4>
+        <p>Help protect vulnerable children by funding safe homes, legal aid, and advocacy programs that defend their rights and secure their future. Every donation makes a difference in a child’s life and wellbeing.</p>
+        <div class="premium-progress-wrap">
+          <div class="premium-progress-amount">
+            <span class="earned">$840M</span>
+            <span class="goal">$1.6B</span>
+          </div>
+          <div class="premium-progress-bar">
+            <div class="premium-progress-fill" data-width="52%"></div>
+          </div>
+        </div>
+        <a href="donations.html?cause=Child Protection" class="premium-btn-support">Empower the Change</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Animate Progress Bars -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".premium-progress-fill").forEach(bar => {
+      const width = bar.getAttribute("data-width");
+      bar.style.width = "0"; // reset
+      setTimeout(() => {
+        bar.style.transition = "width 2s ease";
+        bar.style.width = width;
+      }, 200);
+    });
+  });
+</script>
+
+    </main>
+
+<!-- ============================
+     Footer
+============================= -->
+<footer>
+  <div>
+    <!-- Left Section: Logo + Mission -->
+    <div class="footer-left">
+      <div class="footer-logo">
+        <img src="https://placehold.co/50x50/E10000/fff?text=NIKE" 
+             alt="Nike Foundation Logo">
+        <h3>Nike Foundation</h3>
+      </div>
+      <p>
+        Empowering communities, nurturing lives, transforming futures through sustainable impact.
+      </p>
+    </div>
+
+    <!-- Right Section: Socials + Navigation -->
+    <div class="footer-right">
+      <!-- Social Media -->
+<div class="footer-socials">
+  <a href="https://x.com/TheNikeFdn" aria-label="Twitter" target="_blank" rel="noopener">
+    <i class="fab fa-x-twitter"></i>
+  </a>
+  <a href="#" aria-label="YouTube" target="_blank" rel="noopener">
+    <i class="fab fa-youtube"></i>
+  </a>
+  <a href="https://t.me/+rWQXJfFnZPllYjg8" aria-label="Telegram" target="_blank" rel="noopener">
+    <i class="fab fa-telegram-plane"></i>
+  </a>
+  <a href="https://www.tiktok.com/@thenikefoundation" aria-label="TikTok" target="_blank" rel="noopener">
+    <i class="fab fa-tiktok"></i>
+  </a>
+</div>
+
+
+      <!-- Navigation -->
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="causes.html">Our Causes</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="donations.html">Donate</a>
+      </nav>
+
+      <!-- Copyright -->
+      <p>&copy; 2025 Nike Foundation. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <strong>We use cookies to improve your experience. By continuing to visit this site, you agree to our use of cookies.</strong>
+        <button id="accept-cookies">Accept</button>
+    </div>
+
+    <script src="script.js"></script>
+    <!-- JS Script -->
+    <script src="urgent-alert.js"></script>
+    <!-- Track site views -->
+    <script src="track-view.js"></script>
+</body>
+</html>

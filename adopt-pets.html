@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adopt & Love - The Nike Foundation</title>
+
+  <!-- Meta -->
+  <meta name="description" content="Adopt a rescued pet at a fair rate. Give a dog, cat, or other companion a second chance at life with full documentation.">
+  <meta name="keywords" content="pet adoption, rescue dogs, rescue cats, adopt a pet, animal rescue, The Nike Foundation">
+  <meta name="author" content="The Nike Foundation">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://yourwebsite.com/adopt-pets.html">
+
+  <!-- Social -->
+  <meta property="og:title" content="Adopt & Love - The Nike Foundation">
+  <meta property="og:description" content="Rescued pets are waiting for a forever home. Adopt today with complete documentation.">
+  <meta property="og:image" content="https://yourwebsite.com/images/og-adopt.jpg">
+  <meta property="og:url" content="https://yourwebsite.com/adopt-pets.html">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Adopt & Love - The Nike Foundation">
+  <meta name="twitter:description" content="Rescued pets are waiting for a forever home. Adopt today with complete documentation.">
+  <meta name="twitter:image" content="https://yourwebsite.com/images/twitter-adopt.jpg">
+
+  <!-- Styles -->
+  <link rel="icon" href="https://placehold.co/32x32/E10000/fff?text=NIKE" type="image/x-icon">
+  <link rel="stylesheet" href="style.css"> <!-- Global styles -->
+  <link rel="stylesheet" href="adopt-pets.css"> <!-- Page-specific styles -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Urgent Alert Bar -->
+  <div class="urgent-alert">
+    <p id="alert-message" class="text-sm md:text-base font-semibold uppercase tracking-wide"></p>
+    <a id="alert-link" href="#" class="bg-white text-red-700 font-bold py-2 px-4 rounded-full text-xs md:text-sm hover:bg-gray-100 transition duration-300">
+      Donate Now
+    </a>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="flex items-center">
+      <img src="https://placehold.co/50x50/E10000/fff?text=NIKE" alt="Nike Foundation Logo" class="h-10 w-10 mr-3 rounded-full">
+      <h1 class="text-2xl font-bold" style="font-family: 'Inter', sans-serif;">The Nike Foundation</h1>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav class="hidden md:flex space-x-6 items-center">
+      <a href="index.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Home</a>
+      <a href="about-us.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">About Us</a>
+      <a href="causes.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Our Causes</a>
+      <a href="gallery.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Gallery</a>
+      <a href="donations.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Donate</a>
+      <a href="adopt-pets.html" class="text-gray-700 hover:text-red-600 transition duration-300 font-semibold">Adopt & Love</a>
+    </nav>
+
+    <!-- Mobile Hamburger Menu -->
+    <div class="md:hidden hamburger" id="hamburger-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+
+    <!-- Mobile Navigation Overlay -->
+    <nav class="mobile-menu" id="mobile-menu-overlay">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="about-us.html" class="mobile-link">About Us</a>
+      <a href="causes.html" class="mobile-link">Our Causes</a>
+      <a href="gallery.html" class="mobile-link">Gallery</a>
+      <a href="donations.html" class="mobile-link">Donate</a>
+      <a href="adopt-pets.html" class="mobile-link">Adopt & Love</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="main-hero-section text-white text-center">
+      <h2 class="text-5xl md:text-6xl font-extrabold">Adopt & Love</h2>
+      <p class="text-lg md:text-2xl mt-4 max-w-3xl mx-auto">
+        Rescued pets are ready for forever homes. Adopt at a fair rate with <strong>full documentation</strong>—vaccination, microchip, health records & transfer papers.
+      </p>
+    </section>
+
+   <!-- Search & Filter -->
+<section id="search-section">
+  <div class="search-container">
+    
+    <!-- Input with search icon -->
+    <div class="search-input-wrapper">
+      <i class="fas fa-search"></i>
+      <input type="text" id="search-bar" placeholder="Search pets by name, breed, country, or state...">
+    </div>
+    
+    <!-- Filter Button -->
+    <button id="filter-btn">
+      <i class="fas fa-filter"></i>
+    </button>
+    
+  </div>
+</section>
+
+
+    <!-- Adoptable Pets Grid -->
+    <section class="fade-in bg-white">
+      <div class="max-w-5xl mx-auto gallery-rid px-4" id="adopt-grid">
+        <!-- Cards injected via adopt-pets.js -->
+      </div>
+    </section>
+
+<!-- Adoption Rules -->
+<section class="bg-gray-50 py-12 mt-12">
+  <div class="max-w-5xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-10">Adoption Rules & Guidelines</h3>
+
+    <div class="rules-wrapper">
+      <div class="rule-item">
+        <span class="rule-number">1</span>
+        <p>All pets have been rescued from unsafe conditions and rehabilitated by the <strong>Nike Foundation</strong> before adoption.</p>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">2</span>
+        <p>Adoption delivery or pickup is guaranteed within <strong>2–5 business days</strong> depending on location.</p>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">3</span>
+        <p>Every adopted pet comes with <strong>full documentation</strong>: vaccination records, microchip ID, health history, and official transfer of ownership.</p>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">4</span>
+        <p>Adopters must provide proof of <strong>responsible pet ownership</strong> and proper living conditions during verification.</p>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">5</span>
+        <p>Adoption fees are <strong>not payments for pets</strong> but charity contributions that allow us to rescue and rehabilitate more animals in need.</p>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">6</span>
+        <p>Identity verification is required for all adopters to ensure the safety and welfare of pets.</p>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">7</span>
+        <p>The Nike Foundation partners with <strong>FedEx, DHL, and UPS</strong> to ship pets securely to your location with full tracking.</p>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">8</span>
+        <p>All pets are <strong>well treated, vaccinated, and neutered/spayed</strong> before being released to adopters.</p>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">9</span>
+        <p>Pets are matched by <strong>country and state</strong> to reduce shipping stress and ensure faster adoption.</p>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">10</span>
+        <p>By adopting, you join our mission to <strong>rescue, protect, and give every pet a second chance at life</strong>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      <div class="flex flex-col items-center md:items-start text-center md:text-left md:w-1/2">
+        <div class="flex items-center mb-4">
+          <img src="https://placehold.co/50x50/E10000/fff?text=NIKE" alt="Nike Foundation Logo" class="h-10 w-10 mr-3 rounded-full">
+          <h3 class="text-2xl font-bold">The Nike Foundation</h3>
+        </div>
+        <p class="text-gray-400 text-sm max-w-sm">Empowering communities, nurturing lives, transforming futures through sustainable impact.</p>
+      </div>
+      <div class="flex flex-col items-center md:items-end text-center md:text-right md:w-1/2">
+        <nav class="flex flex-wrap justify-center md:justify-end space-x-4 md:space-x-8 mb-6">
+          <a href="index.html" class="hover:text-red-500 transition duration-300">Home</a>
+          <a href="about-us.html" class="hover:text-red-500 transition duration-300">About Us</a>
+          <a href="causes.html" class="hover:text-red-500 transition duration-300">Our Causes</a>
+          <a href="gallery.html" class="hover:text-red-500 transition duration-300">Gallery</a>
+          <a href="donations.html" class="hover:text-red-500 transition duration-300">Donate</a>
+          <a href="#" class="hover:text-red-500 transition duration-300">My Account</a>
+        </nav>
+        <p class="text-gray-500 text-xs mt-6">&copy; 2025 The Nike Foundation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Adoption Modal (unchanged from your base code) -->
+  <div id="adopt-modal" class="adopt-modal hidden" aria-hidden="true"> ... </div>
+
+  <!-- Cookie Consent Banner -->
+  <div id="cookie-banner" class="cookie-banner">
+    <strong>We use cookies to improve your experience. By continuing to visit this site, you agree to our use of cookies.</strong>
+    <button id="accept-cookies">Accept</button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script src="urgent-alert.js"></script>
+  <script src="adopt-pets.js"></script>
+</body>
+</html>
